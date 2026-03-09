@@ -1,0 +1,1237 @@
+2025-02-05 17:06:10,832 - INFO - Started at 02_05_2025__17_06_05
+2025-02-05 17:06:11,452 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:06:11,453 - INFO - Starting decompression step
+2025-02-05 17:06:14,064 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:08:18,079 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:08:18,080 - INFO - Starting decompression step
+2025-02-05 17:08:20,505 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:10:09,465 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:10:09,466 - INFO - Starting decompression step
+2025-02-05 17:10:14,024 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:12:39,754 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:12:39,755 - INFO - Starting decompression step
+2025-02-05 17:12:42,726 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:14:38,071 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:14:38,072 - INFO - Starting decompression step
+2025-02-05 17:14:40,640 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:14:53,654 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:14:53,655 - INFO - Starting decompression step
+2025-02-05 17:14:57,381 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:16:00,120 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:16:00,122 - INFO - Starting decompression step
+2025-02-05 17:16:02,986 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:18:43,145 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:18:43,146 - INFO - Starting decompression step
+2025-02-05 17:18:45,793 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:20:42,323 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:20:42,325 - INFO - Starting decompression step
+2025-02-05 17:20:47,782 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:20:59,801 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:20:59,801 - INFO - Starting decompression step
+2025-02-05 17:21:02,445 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:23:11,063 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:23:11,065 - INFO - Starting decompression step
+2025-02-05 17:23:13,425 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:25:58,378 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:25:58,379 - INFO - Starting decompression step
+2025-02-05 17:26:00,669 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:28:28,406 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:28:28,407 - INFO - Starting decompression step
+2025-02-05 17:28:30,697 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:32:09,884 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:32:09,885 - INFO - Starting decompression step
+2025-02-05 17:32:14,702 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:34:07,246 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:34:07,247 - INFO - Starting decompression step
+2025-02-05 17:34:09,800 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:35:20,963 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:35:20,964 - INFO - Starting decompression step
+2025-02-05 17:35:23,798 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:36:06,650 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:36:06,651 - INFO - Starting decompression step
+2025-02-05 17:36:08,894 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:38:13,145 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:38:13,146 - INFO - Starting decompression step
+2025-02-05 17:38:15,343 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:38:25,523 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:38:25,524 - INFO - Starting decompression step
+2025-02-05 17:38:27,679 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:40:32,339 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:40:32,340 - INFO - Starting decompression step
+2025-02-05 17:40:34,497 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:42:37,939 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:42:37,940 - INFO - Starting decompression step
+2025-02-05 17:42:40,247 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:44:20,217 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:44:20,218 - INFO - Starting decompression step
+2025-02-05 17:44:22,388 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:46:28,895 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:46:28,897 - INFO - Starting decompression step
+2025-02-05 17:46:31,008 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:48:39,235 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:48:39,237 - INFO - Starting decompression step
+2025-02-05 17:48:41,529 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:49:32,561 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:49:32,562 - INFO - Starting decompression step
+2025-02-05 17:49:34,714 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:51:24,058 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:51:24,058 - INFO - Starting decompression step
+2025-02-05 17:51:26,348 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:53:16,698 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:53:16,699 - INFO - Starting decompression step
+2025-02-05 17:53:18,987 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:54:58,904 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:54:58,905 - INFO - Starting decompression step
+2025-02-05 17:55:01,165 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:56:29,836 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:56:29,837 - INFO - Starting decompression step
+2025-02-05 17:56:32,077 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 17:58:35,103 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 17:58:35,104 - INFO - Starting decompression step
+2025-02-05 17:58:37,394 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:00:30,218 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:00:30,219 - INFO - Starting decompression step
+2025-02-05 18:00:32,362 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:01:28,651 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:01:28,652 - INFO - Starting decompression step
+2025-02-05 18:01:30,839 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:03:36,451 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:03:36,452 - INFO - Starting decompression step
+2025-02-05 18:03:38,673 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:05:21,965 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:05:21,967 - INFO - Starting decompression step
+2025-02-05 18:05:24,203 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:07:33,204 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:07:33,205 - INFO - Starting decompression step
+2025-02-05 18:07:35,625 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:09:33,757 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:09:33,759 - INFO - Starting decompression step
+2025-02-05 18:09:36,026 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:09:46,667 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:09:46,668 - INFO - Starting decompression step
+2025-02-05 18:09:48,982 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:12:00,194 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:12:00,195 - INFO - Starting decompression step
+2025-02-05 18:12:02,443 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:13:27,145 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:13:27,146 - INFO - Starting decompression step
+2025-02-05 18:13:29,509 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:15:04,461 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:15:04,462 - INFO - Starting decompression step
+2025-02-05 18:15:06,801 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:15:33,619 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:15:33,619 - INFO - Starting decompression step
+2025-02-05 18:15:35,859 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:15:46,421 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:15:46,423 - INFO - Starting decompression step
+2025-02-05 18:15:48,791 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:17:28,232 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:17:28,233 - INFO - Starting decompression step
+2025-02-05 18:17:30,495 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:19:12,043 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:19:12,044 - INFO - Starting decompression step
+2025-02-05 18:19:14,272 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:20:43,050 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:20:43,051 - INFO - Starting decompression step
+2025-02-05 18:20:45,246 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:21:49,244 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:21:49,244 - INFO - Starting decompression step
+2025-02-05 18:21:51,411 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:23:48,763 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:23:48,764 - INFO - Starting decompression step
+2025-02-05 18:23:51,077 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:25:58,023 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:25:58,024 - INFO - Starting decompression step
+2025-02-05 18:26:00,221 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:28:03,204 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:28:03,206 - INFO - Starting decompression step
+2025-02-05 18:28:05,362 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:30:16,300 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:30:16,301 - INFO - Starting decompression step
+2025-02-05 18:30:18,676 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:32:04,930 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:32:04,931 - INFO - Starting decompression step
+2025-02-05 18:32:07,142 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:33:47,187 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:33:47,188 - INFO - Starting decompression step
+2025-02-05 18:33:49,476 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:34:54,581 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:34:54,582 - INFO - Starting decompression step
+2025-02-05 18:34:56,949 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:36:07,620 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:36:07,621 - INFO - Starting decompression step
+2025-02-05 18:36:09,934 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:37:40,093 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:37:40,094 - INFO - Starting decompression step
+2025-02-05 18:37:43,833 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:38:59,237 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:38:59,238 - INFO - Starting decompression step
+2025-02-05 18:39:01,358 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:40:29,227 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:40:29,229 - INFO - Starting decompression step
+2025-02-05 18:40:31,464 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:40:42,003 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:40:42,005 - INFO - Starting decompression step
+2025-02-05 18:40:45,156 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:42:57,682 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:42:57,683 - INFO - Starting decompression step
+2025-02-05 18:42:59,801 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:45:03,477 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:45:03,478 - INFO - Starting decompression step
+2025-02-05 18:45:05,623 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:46:42,525 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:46:42,526 - INFO - Starting decompression step
+2025-02-05 18:46:44,831 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:48:24,069 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:48:24,069 - INFO - Starting decompression step
+2025-02-05 18:48:26,376 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:49:56,504 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:49:56,504 - INFO - Starting decompression step
+2025-02-05 18:50:00,043 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:52:02,164 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:52:02,165 - INFO - Starting decompression step
+2025-02-05 18:52:04,278 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:53:28,768 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:53:28,769 - INFO - Starting decompression step
+2025-02-05 18:53:31,028 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:54:41,002 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:54:41,003 - INFO - Starting decompression step
+2025-02-05 18:54:43,155 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:55:54,472 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:55:54,473 - INFO - Starting decompression step
+2025-02-05 18:55:56,759 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:57:48,618 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:57:48,619 - INFO - Starting decompression step
+2025-02-05 18:57:50,680 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 18:59:56,223 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 18:59:56,224 - INFO - Starting decompression step
+2025-02-05 18:59:59,823 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:00:09,727 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:00:09,728 - INFO - Starting decompression step
+2025-02-05 19:00:11,831 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:02:15,697 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:02:15,698 - INFO - Starting decompression step
+2025-02-05 19:02:17,884 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:03:25,247 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:03:25,248 - INFO - Starting decompression step
+2025-02-05 19:03:28,804 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:05:08,686 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:05:08,687 - INFO - Starting decompression step
+2025-02-05 19:05:10,941 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:07:16,698 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:07:16,699 - INFO - Starting decompression step
+2025-02-05 19:07:18,867 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:09:05,822 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:09:05,822 - INFO - Starting decompression step
+2025-02-05 19:09:07,860 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:11:04,561 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:11:04,562 - INFO - Starting decompression step
+2025-02-05 19:11:06,834 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:12:52,935 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:12:52,936 - INFO - Starting decompression step
+2025-02-05 19:12:54,878 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:15:08,144 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:15:08,146 - INFO - Starting decompression step
+2025-02-05 19:15:10,424 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:17:40,528 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:17:40,530 - INFO - Starting decompression step
+2025-02-05 19:17:43,728 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:19:06,132 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:19:06,133 - INFO - Starting decompression step
+2025-02-05 19:19:08,345 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:21:03,188 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:21:03,189 - INFO - Starting decompression step
+2025-02-05 19:21:05,375 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:22:42,042 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:22:42,043 - INFO - Starting decompression step
+2025-02-05 19:22:45,813 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:24:53,546 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:24:53,547 - INFO - Starting decompression step
+2025-02-05 19:24:55,930 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:26:42,536 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:26:42,537 - INFO - Starting decompression step
+2025-02-05 19:26:44,774 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:28:24,033 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:28:24,034 - INFO - Starting decompression step
+2025-02-05 19:28:26,126 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:30:16,675 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:30:16,675 - INFO - Starting decompression step
+2025-02-05 19:30:18,807 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:30:30,090 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:30:30,091 - INFO - Starting decompression step
+2025-02-05 19:30:32,364 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:31:45,368 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:31:45,369 - INFO - Starting decompression step
+2025-02-05 19:31:47,462 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:33:47,347 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:33:47,349 - INFO - Starting decompression step
+2025-02-05 19:33:50,463 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:36:36,614 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:36:36,615 - INFO - Starting decompression step
+2025-02-05 19:36:38,955 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:39:25,230 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:39:25,231 - INFO - Starting decompression step
+2025-02-05 19:39:27,868 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:41:16,234 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:41:16,235 - INFO - Starting decompression step
+2025-02-05 19:41:21,595 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:48:07,490 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:48:07,491 - INFO - Starting decompression step
+2025-02-05 19:48:10,738 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:51:08,298 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:51:08,299 - INFO - Starting decompression step
+2025-02-05 19:51:10,958 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:52:23,500 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:52:23,501 - INFO - Starting decompression step
+2025-02-05 19:52:26,066 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:54:50,199 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:54:50,200 - INFO - Starting decompression step
+2025-02-05 19:54:56,354 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:57:32,256 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:57:32,257 - INFO - Starting decompression step
+2025-02-05 19:57:35,176 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 19:59:13,705 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 19:59:13,706 - INFO - Starting decompression step
+2025-02-05 19:59:16,971 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:02:13,511 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:02:13,512 - INFO - Starting decompression step
+2025-02-05 20:02:17,140 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:05:38,775 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:05:38,777 - INFO - Starting decompression step
+2025-02-05 20:05:42,418 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:07:19,131 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:07:19,132 - INFO - Starting decompression step
+2025-02-05 20:07:21,378 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:09:10,848 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:09:10,849 - INFO - Starting decompression step
+2025-02-05 20:09:14,113 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:11:35,803 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:11:35,804 - INFO - Starting decompression step
+2025-02-05 20:11:39,672 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:14:10,239 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:14:10,240 - INFO - Starting decompression step
+2025-02-05 20:14:13,258 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:17:12,640 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:17:12,642 - INFO - Starting decompression step
+2025-02-05 20:17:16,404 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:20:36,384 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:20:36,386 - INFO - Starting decompression step
+2025-02-05 20:20:40,364 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:23:26,910 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:23:26,911 - INFO - Starting decompression step
+2025-02-05 20:23:29,368 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:25:51,077 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:25:51,078 - INFO - Starting decompression step
+2025-02-05 20:25:54,096 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:26:07,372 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:26:07,374 - INFO - Starting decompression step
+2025-02-05 20:26:10,158 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:28:17,278 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:28:17,279 - INFO - Starting decompression step
+2025-02-05 20:28:19,946 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:30:44,720 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:30:44,721 - INFO - Starting decompression step
+2025-02-05 20:30:47,560 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:33:06,326 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:33:06,327 - INFO - Starting decompression step
+2025-02-05 20:33:08,880 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:34:39,154 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:34:39,155 - INFO - Starting decompression step
+2025-02-05 20:34:41,866 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:37:03,933 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:37:03,934 - INFO - Starting decompression step
+2025-02-05 20:37:06,606 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:39:01,128 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:39:01,130 - INFO - Starting decompression step
+2025-02-05 20:39:03,930 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:40:13,191 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:40:13,192 - INFO - Starting decompression step
+2025-02-05 20:40:15,750 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:42:13,182 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:42:13,183 - INFO - Starting decompression step
+2025-02-05 20:42:15,968 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:43:37,706 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:43:37,707 - INFO - Starting decompression step
+2025-02-05 20:43:40,568 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:43:52,910 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:43:52,911 - INFO - Starting decompression step
+2025-02-05 20:43:55,527 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:44:07,653 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:44:07,654 - INFO - Starting decompression step
+2025-02-05 20:44:10,371 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:46:23,031 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:46:23,033 - INFO - Starting decompression step
+2025-02-05 20:46:25,885 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:47:59,399 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:47:59,400 - INFO - Starting decompression step
+2025-02-05 20:48:02,051 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:49:40,736 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:49:40,737 - INFO - Starting decompression step
+2025-02-05 20:49:43,008 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:51:57,185 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:51:57,186 - INFO - Starting decompression step
+2025-02-05 20:51:59,376 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:54:05,633 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:54:05,635 - INFO - Starting decompression step
+2025-02-05 20:54:07,973 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:56:05,327 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:56:05,327 - INFO - Starting decompression step
+2025-02-05 20:56:07,820 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:57:25,249 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:57:25,251 - INFO - Starting decompression step
+2025-02-05 20:57:29,376 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 20:59:14,188 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 20:59:14,189 - INFO - Starting decompression step
+2025-02-05 20:59:17,257 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:02:27,894 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:02:27,896 - INFO - Starting decompression step
+2025-02-05 21:02:32,078 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:05:27,107 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:05:27,107 - INFO - Starting decompression step
+2025-02-05 21:05:29,451 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:08:13,838 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:08:13,839 - INFO - Starting decompression step
+2025-02-05 21:08:19,540 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:11:33,344 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:11:33,345 - INFO - Starting decompression step
+2025-02-05 21:11:37,996 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:14:50,061 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:14:50,063 - INFO - Starting decompression step
+2025-02-05 21:14:54,730 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:15:16,078 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:15:16,080 - INFO - Starting decompression step
+2025-02-05 21:15:20,716 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:19:02,191 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:19:02,192 - INFO - Starting decompression step
+2025-02-05 21:19:06,665 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:25:41,649 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:25:41,651 - INFO - Starting decompression step
+2025-02-05 21:25:47,564 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:29:03,008 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:29:03,009 - INFO - Starting decompression step
+2025-02-05 21:29:06,849 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:31:37,665 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:31:37,667 - INFO - Starting decompression step
+2025-02-05 21:31:41,518 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:31:58,718 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:31:58,719 - INFO - Starting decompression step
+2025-02-05 21:32:02,509 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:35:16,571 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:35:16,573 - INFO - Starting decompression step
+2025-02-05 21:35:20,334 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:37:29,449 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:37:29,450 - INFO - Starting decompression step
+2025-02-05 21:37:33,189 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:40:16,462 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:40:16,463 - INFO - Starting decompression step
+2025-02-05 21:40:20,308 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:43:07,034 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:43:07,035 - INFO - Starting decompression step
+2025-02-05 21:43:10,705 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:46:59,650 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:46:59,652 - INFO - Starting decompression step
+2025-02-05 21:47:03,758 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:49:00,544 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:49:00,545 - INFO - Starting decompression step
+2025-02-05 21:49:04,556 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:52:08,498 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:52:08,500 - INFO - Starting decompression step
+2025-02-05 21:52:12,154 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:55:25,546 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:55:25,547 - INFO - Starting decompression step
+2025-02-05 21:55:30,772 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 21:58:37,670 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 21:58:37,671 - INFO - Starting decompression step
+2025-02-05 21:58:41,711 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:00:34,266 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:00:34,268 - INFO - Starting decompression step
+2025-02-05 22:00:37,885 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:03:16,097 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:03:16,098 - INFO - Starting decompression step
+2025-02-05 22:03:19,911 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:05:46,401 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:05:46,403 - INFO - Starting decompression step
+2025-02-05 22:05:50,432 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:08:28,362 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:08:28,363 - INFO - Starting decompression step
+2025-02-05 22:08:32,748 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:10:23,045 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:10:23,047 - INFO - Starting decompression step
+2025-02-05 22:10:26,770 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:13:33,972 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:13:33,973 - INFO - Starting decompression step
+2025-02-05 22:13:37,557 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:13:55,076 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:13:55,077 - INFO - Starting decompression step
+2025-02-05 22:13:58,249 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:17:02,951 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:17:02,952 - INFO - Starting decompression step
+2025-02-05 22:17:06,872 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:20:49,963 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:20:49,965 - INFO - Starting decompression step
+2025-02-05 22:20:53,267 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:22:57,982 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:22:57,984 - INFO - Starting decompression step
+2025-02-05 22:23:02,599 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:25:20,498 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:25:20,500 - INFO - Starting decompression step
+2025-02-05 22:25:24,375 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:28:50,270 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:28:50,271 - INFO - Starting decompression step
+2025-02-05 22:28:53,631 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:32:52,258 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:32:52,261 - INFO - Starting decompression step
+2025-02-05 22:32:58,435 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:36:38,243 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:36:38,244 - INFO - Starting decompression step
+2025-02-05 22:36:42,061 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:39:49,349 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:39:49,350 - INFO - Starting decompression step
+2025-02-05 22:39:53,053 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:41:51,663 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:41:51,664 - INFO - Starting decompression step
+2025-02-05 22:41:55,512 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:45:14,087 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:45:14,088 - INFO - Starting decompression step
+2025-02-05 22:45:17,898 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:47:56,923 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:47:56,924 - INFO - Starting decompression step
+2025-02-05 22:48:00,658 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:49:40,516 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:49:40,518 - INFO - Starting decompression step
+2025-02-05 22:49:44,232 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:52:51,768 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:52:51,769 - INFO - Starting decompression step
+2025-02-05 22:52:55,479 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:56:13,853 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:56:13,854 - INFO - Starting decompression step
+2025-02-05 22:56:17,487 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 22:59:04,591 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 22:59:04,592 - INFO - Starting decompression step
+2025-02-05 22:59:08,252 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:01:44,613 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:01:44,614 - INFO - Starting decompression step
+2025-02-05 23:01:48,429 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:04:18,204 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:04:18,205 - INFO - Starting decompression step
+2025-02-05 23:04:21,999 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:07:36,850 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:07:36,851 - INFO - Starting decompression step
+2025-02-05 23:07:40,747 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:09:43,374 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:09:43,375 - INFO - Starting decompression step
+2025-02-05 23:09:47,218 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:12:57,908 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:12:57,909 - INFO - Starting decompression step
+2025-02-05 23:13:01,759 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:15:58,762 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:15:58,764 - INFO - Starting decompression step
+2025-02-05 23:16:02,625 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:19:18,551 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:19:18,553 - INFO - Starting decompression step
+2025-02-05 23:19:22,466 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:21:39,516 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:21:39,517 - INFO - Starting decompression step
+2025-02-05 23:21:43,441 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:23:52,859 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:23:52,860 - INFO - Starting decompression step
+2025-02-05 23:23:56,673 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:26:31,368 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:26:31,369 - INFO - Starting decompression step
+2025-02-05 23:26:35,284 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:29:30,215 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:29:30,218 - INFO - Starting decompression step
+2025-02-05 23:29:34,091 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:32:05,424 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:32:05,425 - INFO - Starting decompression step
+2025-02-05 23:32:09,354 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:35:38,088 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:35:38,089 - INFO - Starting decompression step
+2025-02-05 23:35:42,340 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:38:38,446 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:38:38,448 - INFO - Starting decompression step
+2025-02-05 23:38:42,642 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:41:53,298 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:41:53,300 - INFO - Starting decompression step
+2025-02-05 23:41:58,201 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:44:50,763 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:44:50,764 - INFO - Starting decompression step
+2025-02-05 23:44:55,046 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:47:47,998 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:47:48,000 - INFO - Starting decompression step
+2025-02-05 23:47:51,934 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:50:45,962 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:50:45,964 - INFO - Starting decompression step
+2025-02-05 23:50:50,030 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:54:02,314 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:54:02,315 - INFO - Starting decompression step
+2025-02-05 23:54:06,321 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:56:42,927 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:56:42,929 - INFO - Starting decompression step
+2025-02-05 23:56:47,203 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-05 23:59:50,085 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-05 23:59:50,086 - INFO - Starting decompression step
+2025-02-05 23:59:54,205 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:03:13,314 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:03:13,315 - INFO - Starting decompression step
+2025-02-06 00:03:17,587 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:05:51,526 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:05:51,527 - INFO - Starting decompression step
+2025-02-06 00:05:55,600 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:08:36,824 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:08:36,825 - INFO - Starting decompression step
+2025-02-06 00:08:40,982 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:12:31,572 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:12:31,574 - INFO - Starting decompression step
+2025-02-06 00:12:35,858 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:16:03,342 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:16:03,343 - INFO - Starting decompression step
+2025-02-06 00:16:07,541 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:17:35,414 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:17:35,415 - INFO - Starting decompression step
+2025-02-06 00:17:40,247 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:21:27,096 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:21:27,097 - INFO - Starting decompression step
+2025-02-06 00:21:31,277 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:23:33,722 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:23:33,723 - INFO - Starting decompression step
+2025-02-06 00:23:37,818 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:26:43,647 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:26:43,648 - INFO - Starting decompression step
+2025-02-06 00:26:47,800 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:27:07,344 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:27:07,345 - INFO - Starting decompression step
+2025-02-06 00:27:11,466 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:27:30,946 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:27:30,947 - INFO - Starting decompression step
+2025-02-06 00:27:35,111 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:30:15,492 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:30:15,493 - INFO - Starting decompression step
+2025-02-06 00:30:19,745 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:33:15,060 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:33:15,061 - INFO - Starting decompression step
+2025-02-06 00:33:19,226 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:37:12,688 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:37:12,690 - INFO - Starting decompression step
+2025-02-06 00:37:16,768 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:40:14,640 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:40:14,641 - INFO - Starting decompression step
+2025-02-06 00:40:18,760 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:43:43,383 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:43:43,384 - INFO - Starting decompression step
+2025-02-06 00:43:47,177 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:46:44,906 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:46:44,907 - INFO - Starting decompression step
+2025-02-06 00:46:48,609 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:48:59,651 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:48:59,652 - INFO - Starting decompression step
+2025-02-06 00:49:03,603 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:52:14,036 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:52:14,037 - INFO - Starting decompression step
+2025-02-06 00:52:18,028 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:54:19,098 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:54:19,099 - INFO - Starting decompression step
+2025-02-06 00:54:22,661 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 00:58:17,781 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 00:58:17,782 - INFO - Starting decompression step
+2025-02-06 00:58:21,730 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:00:24,036 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:00:24,037 - INFO - Starting decompression step
+2025-02-06 01:00:28,881 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:03:10,231 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:03:10,233 - INFO - Starting decompression step
+2025-02-06 01:03:15,215 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:05:55,233 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:05:55,235 - INFO - Starting decompression step
+2025-02-06 01:06:00,102 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:08:00,159 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:08:00,160 - INFO - Starting decompression step
+2025-02-06 01:08:03,973 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:10:23,916 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:10:23,917 - INFO - Starting decompression step
+2025-02-06 01:10:28,332 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:13:33,587 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:13:33,588 - INFO - Starting decompression step
+2025-02-06 01:13:37,348 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:15:53,371 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:15:53,372 - INFO - Starting decompression step
+2025-02-06 01:15:57,104 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:18:52,598 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:18:52,600 - INFO - Starting decompression step
+2025-02-06 01:18:56,208 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:20:38,000 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:20:38,001 - INFO - Starting decompression step
+2025-02-06 01:20:41,907 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:23:26,958 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:23:26,959 - INFO - Starting decompression step
+2025-02-06 01:23:31,875 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:23:49,424 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:23:49,425 - INFO - Starting decompression step
+2025-02-06 01:23:53,078 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:27:00,568 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:27:00,569 - INFO - Starting decompression step
+2025-02-06 01:27:03,960 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:29:22,380 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:29:22,381 - INFO - Starting decompression step
+2025-02-06 01:29:26,225 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:32:31,940 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:32:31,942 - INFO - Starting decompression step
+2025-02-06 01:32:35,888 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:34:34,448 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:34:34,449 - INFO - Starting decompression step
+2025-02-06 01:34:38,153 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:36:42,654 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:36:42,655 - INFO - Starting decompression step
+2025-02-06 01:36:47,146 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:39:59,724 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:39:59,725 - INFO - Starting decompression step
+2025-02-06 01:40:03,577 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:41:43,113 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:41:43,116 - INFO - Starting decompression step
+2025-02-06 01:41:47,879 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:43:27,708 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:43:27,710 - INFO - Starting decompression step
+2025-02-06 01:43:32,483 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:46:38,855 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:46:38,856 - INFO - Starting decompression step
+2025-02-06 01:46:42,482 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:49:55,492 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:49:55,494 - INFO - Starting decompression step
+2025-02-06 01:50:00,020 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:53:01,628 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:53:01,629 - INFO - Starting decompression step
+2025-02-06 01:53:05,345 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:55:57,373 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:55:57,374 - INFO - Starting decompression step
+2025-02-06 01:56:02,045 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 01:58:30,882 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 01:58:30,884 - INFO - Starting decompression step
+2025-02-06 01:58:34,739 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:00:28,232 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:00:28,233 - INFO - Starting decompression step
+2025-02-06 02:00:32,844 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:03:36,318 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:03:36,319 - INFO - Starting decompression step
+2025-02-06 02:03:39,956 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:06:28,313 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:06:28,314 - INFO - Starting decompression step
+2025-02-06 02:06:32,545 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:09:55,181 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:09:55,182 - INFO - Starting decompression step
+2025-02-06 02:09:58,846 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:10:17,423 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:10:17,424 - INFO - Starting decompression step
+2025-02-06 02:10:21,394 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:11:43,381 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:11:43,382 - INFO - Starting decompression step
+2025-02-06 02:11:48,212 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:12:05,707 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:12:05,709 - INFO - Starting decompression step
+2025-02-06 02:12:09,391 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:13:40,729 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:13:40,731 - INFO - Starting decompression step
+2025-02-06 02:13:44,683 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:16:26,978 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:16:26,979 - INFO - Starting decompression step
+2025-02-06 02:16:31,517 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:17:34,561 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:17:34,562 - INFO - Starting decompression step
+2025-02-06 02:17:38,869 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:20:48,556 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:20:48,557 - INFO - Starting decompression step
+2025-02-06 02:20:52,253 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:23:04,227 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:23:04,228 - INFO - Starting decompression step
+2025-02-06 02:23:08,055 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:26:09,216 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:26:09,217 - INFO - Starting decompression step
+2025-02-06 02:26:12,925 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:29:04,958 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:29:04,959 - INFO - Starting decompression step
+2025-02-06 02:29:08,595 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:32:13,386 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:32:13,387 - INFO - Starting decompression step
+2025-02-06 02:32:18,047 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:35:03,429 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:35:03,430 - INFO - Starting decompression step
+2025-02-06 02:35:07,056 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:37:56,020 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:37:56,021 - INFO - Starting decompression step
+2025-02-06 02:37:59,677 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:40:17,770 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:40:17,771 - INFO - Starting decompression step
+2025-02-06 02:40:21,773 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:43:49,161 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:43:49,163 - INFO - Starting decompression step
+2025-02-06 02:43:52,769 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:47:23,896 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:47:23,897 - INFO - Starting decompression step
+2025-02-06 02:47:27,572 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:49:36,407 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:49:36,408 - INFO - Starting decompression step
+2025-02-06 02:49:40,398 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:51:39,367 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:51:39,368 - INFO - Starting decompression step
+2025-02-06 02:51:42,817 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:52:00,387 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:52:00,388 - INFO - Starting decompression step
+2025-02-06 02:52:04,831 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:54:04,651 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:54:04,652 - INFO - Starting decompression step
+2025-02-06 02:54:08,447 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 02:57:26,972 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 02:57:26,973 - INFO - Starting decompression step
+2025-02-06 02:57:30,838 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:00:52,802 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:00:52,804 - INFO - Starting decompression step
+2025-02-06 03:00:56,454 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:02:59,886 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:02:59,887 - INFO - Starting decompression step
+2025-02-06 03:03:04,379 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:06:31,231 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:06:31,232 - INFO - Starting decompression step
+2025-02-06 03:06:34,981 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:08:50,067 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:08:50,069 - INFO - Starting decompression step
+2025-02-06 03:08:53,832 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:12:19,572 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:12:19,573 - INFO - Starting decompression step
+2025-02-06 03:12:23,161 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:14:40,373 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:14:40,374 - INFO - Starting decompression step
+2025-02-06 03:14:44,578 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:17:10,284 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:17:10,285 - INFO - Starting decompression step
+2025-02-06 03:17:14,029 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:20:28,260 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:20:28,262 - INFO - Starting decompression step
+2025-02-06 03:20:32,894 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:22:35,070 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:22:35,071 - INFO - Starting decompression step
+2025-02-06 03:22:38,794 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:25:46,495 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:25:46,496 - INFO - Starting decompression step
+2025-02-06 03:25:50,986 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:27:15,202 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:27:15,203 - INFO - Starting decompression step
+2025-02-06 03:27:19,724 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:30:11,734 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:30:11,735 - INFO - Starting decompression step
+2025-02-06 03:30:15,425 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:33:16,103 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:33:16,105 - INFO - Starting decompression step
+2025-02-06 03:33:20,027 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:35:30,380 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:35:30,382 - INFO - Starting decompression step
+2025-02-06 03:35:34,791 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:38:13,523 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:38:13,524 - INFO - Starting decompression step
+2025-02-06 03:38:17,732 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:38:36,527 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:38:36,529 - INFO - Starting decompression step
+2025-02-06 03:38:40,349 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:40:39,115 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:40:39,116 - INFO - Starting decompression step
+2025-02-06 03:40:43,003 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:41:00,126 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:41:00,127 - INFO - Starting decompression step
+2025-02-06 03:41:05,186 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:44:07,678 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:44:07,679 - INFO - Starting decompression step
+2025-02-06 03:44:11,343 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:46:41,844 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:46:41,845 - INFO - Starting decompression step
+2025-02-06 03:46:45,837 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:48:43,502 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:48:43,504 - INFO - Starting decompression step
+2025-02-06 03:48:48,281 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:50:58,276 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:50:58,277 - INFO - Starting decompression step
+2025-02-06 03:51:02,022 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:52:56,358 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:52:56,359 - INFO - Starting decompression step
+2025-02-06 03:52:59,838 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:56:05,025 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:56:05,026 - INFO - Starting decompression step
+2025-02-06 03:56:08,786 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 03:58:47,821 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 03:58:47,823 - INFO - Starting decompression step
+2025-02-06 03:58:51,937 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:01:30,509 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:01:30,511 - INFO - Starting decompression step
+2025-02-06 04:01:35,386 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:01:52,917 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:01:52,919 - INFO - Starting decompression step
+2025-02-06 04:01:56,545 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:05:04,214 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:05:04,216 - INFO - Starting decompression step
+2025-02-06 04:05:08,112 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:05:25,592 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:05:25,593 - INFO - Starting decompression step
+2025-02-06 04:05:29,119 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:08:41,812 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:08:41,813 - INFO - Starting decompression step
+2025-02-06 04:08:45,722 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:11:35,707 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:11:35,709 - INFO - Starting decompression step
+2025-02-06 04:11:39,592 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:14:33,382 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:14:33,383 - INFO - Starting decompression step
+2025-02-06 04:14:37,226 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:17:14,783 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:17:14,784 - INFO - Starting decompression step
+2025-02-06 04:17:18,990 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:20:26,029 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:20:26,031 - INFO - Starting decompression step
+2025-02-06 04:20:29,639 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:20:47,362 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:20:47,363 - INFO - Starting decompression step
+2025-02-06 04:20:51,041 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:23:41,981 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:23:41,982 - INFO - Starting decompression step
+2025-02-06 04:23:45,712 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:26:26,023 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:26:26,024 - INFO - Starting decompression step
+2025-02-06 04:26:29,881 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:29:06,087 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:29:06,088 - INFO - Starting decompression step
+2025-02-06 04:29:09,749 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:32:05,911 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:32:05,912 - INFO - Starting decompression step
+2025-02-06 04:32:09,522 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:35:12,808 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:35:12,809 - INFO - Starting decompression step
+2025-02-06 04:35:16,433 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:38:30,990 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:38:30,992 - INFO - Starting decompression step
+2025-02-06 04:38:35,350 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:41:44,153 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:41:44,154 - INFO - Starting decompression step
+2025-02-06 04:41:47,875 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:44:50,682 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:44:50,684 - INFO - Starting decompression step
+2025-02-06 04:44:54,544 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:48:33,598 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:48:33,600 - INFO - Starting decompression step
+2025-02-06 04:48:37,456 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:48:54,525 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:48:54,527 - INFO - Starting decompression step
+2025-02-06 04:48:58,255 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:50:57,800 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:50:57,801 - INFO - Starting decompression step
+2025-02-06 04:51:01,436 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:52:02,167 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:52:02,168 - INFO - Starting decompression step
+2025-02-06 04:52:06,297 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:54:59,786 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:54:59,787 - INFO - Starting decompression step
+2025-02-06 04:55:03,762 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 04:58:00,581 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 04:58:00,582 - INFO - Starting decompression step
+2025-02-06 04:58:04,690 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:00:31,920 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:00:31,922 - INFO - Starting decompression step
+2025-02-06 05:00:36,257 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:03:39,209 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:03:39,210 - INFO - Starting decompression step
+2025-02-06 05:03:42,764 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:06:55,218 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:06:55,219 - INFO - Starting decompression step
+2025-02-06 05:06:58,886 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:09:39,779 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:09:39,780 - INFO - Starting decompression step
+2025-02-06 05:09:43,734 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:12:40,094 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:12:40,095 - INFO - Starting decompression step
+2025-02-06 05:12:43,848 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:15:24,226 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:15:24,227 - INFO - Starting decompression step
+2025-02-06 05:15:28,171 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:17:45,266 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:17:45,267 - INFO - Starting decompression step
+2025-02-06 05:17:49,195 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:21:26,433 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:21:26,434 - INFO - Starting decompression step
+2025-02-06 05:21:29,908 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:24:07,156 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:24:07,157 - INFO - Starting decompression step
+2025-02-06 05:24:11,002 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:24:29,496 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:24:29,497 - INFO - Starting decompression step
+2025-02-06 05:24:33,332 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:28:05,728 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:28:05,729 - INFO - Starting decompression step
+2025-02-06 05:28:09,540 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:31:13,775 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:31:13,776 - INFO - Starting decompression step
+2025-02-06 05:31:17,723 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:33:49,415 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:33:49,417 - INFO - Starting decompression step
+2025-02-06 05:33:54,207 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:35:04,338 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:35:04,339 - INFO - Starting decompression step
+2025-02-06 05:35:08,842 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:37:30,733 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:37:30,735 - INFO - Starting decompression step
+2025-02-06 05:37:34,650 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:39:30,193 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:39:30,195 - INFO - Starting decompression step
+2025-02-06 05:39:34,110 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:39:53,237 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:39:53,238 - INFO - Starting decompression step
+2025-02-06 05:39:56,883 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:42:51,837 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:42:51,839 - INFO - Starting decompression step
+2025-02-06 05:42:55,991 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:47:06,581 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:47:06,583 - INFO - Starting decompression step
+2025-02-06 05:47:10,572 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:49:45,154 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:49:45,156 - INFO - Starting decompression step
+2025-02-06 05:49:48,715 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:52:32,069 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:52:32,071 - INFO - Starting decompression step
+2025-02-06 05:52:35,830 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:55:43,767 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:55:43,768 - INFO - Starting decompression step
+2025-02-06 05:55:47,465 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 05:57:57,919 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 05:57:57,920 - INFO - Starting decompression step
+2025-02-06 05:58:01,572 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:00:51,458 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:00:51,459 - INFO - Starting decompression step
+2025-02-06 06:00:55,155 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:03:55,839 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:03:55,840 - INFO - Starting decompression step
+2025-02-06 06:03:59,607 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:06:03,198 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:06:03,199 - INFO - Starting decompression step
+2025-02-06 06:06:08,033 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:09:10,097 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:09:10,098 - INFO - Starting decompression step
+2025-02-06 06:09:13,921 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:11:33,042 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:11:33,043 - INFO - Starting decompression step
+2025-02-06 06:11:37,669 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:14:45,619 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:14:45,620 - INFO - Starting decompression step
+2025-02-06 06:14:49,691 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:16:49,260 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:16:49,262 - INFO - Starting decompression step
+2025-02-06 06:16:53,746 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:19:48,373 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:19:48,374 - INFO - Starting decompression step
+2025-02-06 06:19:53,208 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:21:48,236 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:21:48,238 - INFO - Starting decompression step
+2025-02-06 06:21:52,510 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:24:12,119 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:24:12,121 - INFO - Starting decompression step
+2025-02-06 06:24:15,963 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:26:51,600 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:26:51,600 - INFO - Starting decompression step
+2025-02-06 06:26:55,458 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:27:12,636 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:27:12,637 - INFO - Starting decompression step
+2025-02-06 06:27:16,304 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:29:52,161 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:29:52,162 - INFO - Starting decompression step
+2025-02-06 06:29:55,918 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:33:01,429 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:33:01,430 - INFO - Starting decompression step
+2025-02-06 06:33:05,155 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:36:01,293 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:36:01,295 - INFO - Starting decompression step
+2025-02-06 06:36:05,198 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:39:20,355 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:39:20,357 - INFO - Starting decompression step
+2025-02-06 06:39:24,791 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:42:51,521 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:42:51,523 - INFO - Starting decompression step
+2025-02-06 06:42:56,328 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:45:52,855 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:45:52,856 - INFO - Starting decompression step
+2025-02-06 06:45:56,628 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:46:14,034 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:46:14,035 - INFO - Starting decompression step
+2025-02-06 06:46:17,764 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:49:49,678 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:49:49,679 - INFO - Starting decompression step
+2025-02-06 06:49:54,377 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:52:16,744 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:52:16,745 - INFO - Starting decompression step
+2025-02-06 06:52:20,516 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:55:04,847 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:55:04,848 - INFO - Starting decompression step
+2025-02-06 06:55:08,919 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:57:53,564 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:57:53,566 - INFO - Starting decompression step
+2025-02-06 06:57:57,112 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 06:59:54,119 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 06:59:54,121 - INFO - Starting decompression step
+2025-02-06 06:59:57,828 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:00:15,493 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:00:15,495 - INFO - Starting decompression step
+2025-02-06 07:00:19,245 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:02:58,167 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:02:58,169 - INFO - Starting decompression step
+2025-02-06 07:03:01,569 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:05:10,656 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:05:10,657 - INFO - Starting decompression step
+2025-02-06 07:05:14,489 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:08:20,485 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:08:20,487 - INFO - Starting decompression step
+2025-02-06 07:08:25,114 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:10:54,911 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:10:54,912 - INFO - Starting decompression step
+2025-02-06 07:10:58,973 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:14:17,292 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:14:17,293 - INFO - Starting decompression step
+2025-02-06 07:14:21,384 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:16:21,739 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:16:21,740 - INFO - Starting decompression step
+2025-02-06 07:16:26,672 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:16:45,710 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:16:45,711 - INFO - Starting decompression step
+2025-02-06 07:16:49,799 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:17:07,631 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:17:07,633 - INFO - Starting decompression step
+2025-02-06 07:17:12,861 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:20:28,824 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:20:28,825 - INFO - Starting decompression step
+2025-02-06 07:20:33,078 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:23:12,806 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:23:12,808 - INFO - Starting decompression step
+2025-02-06 07:23:16,740 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:25:25,965 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:25:25,967 - INFO - Starting decompression step
+2025-02-06 07:25:29,413 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:28:29,576 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:28:29,577 - INFO - Starting decompression step
+2025-02-06 07:28:33,557 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:31:24,431 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:31:24,432 - INFO - Starting decompression step
+2025-02-06 07:31:28,141 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:36:56,874 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:36:56,875 - INFO - Starting decompression step
+2025-02-06 07:37:01,132 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:40:21,881 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:40:21,882 - INFO - Starting decompression step
+2025-02-06 07:40:26,679 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:43:20,571 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:43:20,572 - INFO - Starting decompression step
+2025-02-06 07:43:25,083 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:47:02,516 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:47:02,518 - INFO - Starting decompression step
+2025-02-06 07:47:06,224 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:49:39,160 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:49:39,162 - INFO - Starting decompression step
+2025-02-06 07:49:44,460 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:51:32,549 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:51:32,550 - INFO - Starting decompression step
+2025-02-06 07:51:36,636 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:55:31,965 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:55:31,966 - INFO - Starting decompression step
+2025-02-06 07:55:36,123 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 07:59:27,186 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 07:59:27,189 - INFO - Starting decompression step
+2025-02-06 07:59:31,442 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:01:50,875 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:01:50,877 - INFO - Starting decompression step
+2025-02-06 08:01:54,957 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:04:51,616 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:04:51,619 - INFO - Starting decompression step
+2025-02-06 08:04:55,726 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:05:15,293 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:05:15,295 - INFO - Starting decompression step
+2025-02-06 08:05:19,354 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:08:39,204 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:08:39,205 - INFO - Starting decompression step
+2025-02-06 08:08:43,438 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:09:01,621 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:09:01,622 - INFO - Starting decompression step
+2025-02-06 08:09:05,836 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:09:24,941 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:09:24,943 - INFO - Starting decompression step
+2025-02-06 08:09:29,163 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:13:01,121 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:13:01,122 - INFO - Starting decompression step
+2025-02-06 08:13:05,330 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:16:16,965 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:16:16,967 - INFO - Starting decompression step
+2025-02-06 08:16:21,138 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:19:25,833 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:19:25,834 - INFO - Starting decompression step
+2025-02-06 08:19:29,882 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:22:00,256 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:22:00,258 - INFO - Starting decompression step
+2025-02-06 08:22:04,346 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:25:32,785 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:25:32,786 - INFO - Starting decompression step
+2025-02-06 08:25:36,807 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:29:15,579 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:29:15,581 - INFO - Starting decompression step
+2025-02-06 08:29:19,832 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:31:38,256 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:31:38,258 - INFO - Starting decompression step
+2025-02-06 08:31:42,479 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:32:01,621 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:32:01,623 - INFO - Starting decompression step
+2025-02-06 08:32:05,770 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:33:36,957 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:33:36,959 - INFO - Starting decompression step
+2025-02-06 08:33:40,967 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:37:08,941 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:37:08,942 - INFO - Starting decompression step
+2025-02-06 08:37:13,184 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:39:32,283 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:39:32,284 - INFO - Starting decompression step
+2025-02-06 08:39:36,538 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:42:56,127 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:42:56,128 - INFO - Starting decompression step
+2025-02-06 08:43:00,426 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:46:02,563 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:46:02,565 - INFO - Starting decompression step
+2025-02-06 08:46:06,779 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:50:44,247 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:50:44,248 - INFO - Starting decompression step
+2025-02-06 08:50:48,356 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:52:36,014 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:52:36,015 - INFO - Starting decompression step
+2025-02-06 08:52:40,203 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:52:58,452 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:52:58,453 - INFO - Starting decompression step
+2025-02-06 08:53:05,109 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 08:58:10,149 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 08:58:10,152 - INFO - Starting decompression step
+2025-02-06 08:58:15,182 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:03:32,599 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:03:32,601 - INFO - Starting decompression step
+2025-02-06 09:03:37,362 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:07:42,652 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:07:42,653 - INFO - Starting decompression step
+2025-02-06 09:07:47,543 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:10:52,283 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:10:52,285 - INFO - Starting decompression step
+2025-02-06 09:10:58,312 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:16:06,867 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:16:06,869 - INFO - Starting decompression step
+2025-02-06 09:16:12,748 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:18:32,973 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:18:32,975 - INFO - Starting decompression step
+2025-02-06 09:18:39,563 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:23:01,057 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:23:01,059 - INFO - Starting decompression step
+2025-02-06 09:23:06,447 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:26:14,641 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:26:14,642 - INFO - Starting decompression step
+2025-02-06 09:26:20,720 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:29:42,909 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:29:42,911 - INFO - Starting decompression step
+2025-02-06 09:29:47,901 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:33:46,937 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:33:46,939 - INFO - Starting decompression step
+2025-02-06 09:33:51,171 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
+2025-02-06 09:36:37,879 - DEBUG - reflectance_array dim: (101, 101, 3)
+2025-02-06 09:36:37,880 - INFO - Starting decompression step
+2025-02-06 09:36:43,138 - INFO - Dumping pred to Dump/pred_detection_tests_02_05_2025__17_06_05.pkl
