@@ -1,4 +1,4 @@
-"""How far does ONE random bit flip in the compressed stream reach? (reviewer 2, comment on Fig. 3b)
+"""How far does ONE random bit flip in the compressed stream reach?
 
 For every flip we compare, with the unmodified stream,
   * the entropy-decoded mapped indices (what the entropy decoder delivers, before any prediction), and

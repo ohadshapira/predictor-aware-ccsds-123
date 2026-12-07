@@ -1,4 +1,4 @@
-"""Fig. 4 of the manuscript: what ONE flipped bit of the compressed stream does, and what the receiver finds (two examples).
+"""Fig. 3 of the paper: what ONE flipped bit of the compressed stream does, and what the receiver finds (two examples).
 
 Everything is produced with the codec, the 24+8 record and the final receiver of the paper (two confirmation rows, backtracking,
 second pass; settings of run_final2.py); nothing is replayed from older code.
