@@ -1,0 +1,10 @@
+crop: 761 control trials repeated, differences so far: 0
+full: 30 control trials repeated, differences so far: 0
+ablation_crop_no_diag: 60 control trials repeated, differences so far: 0
+ablation_full_no_diag: 2 control trials repeated, differences so far: 0
+ablation_crop_no_backtrack: 60 control trials repeated, differences so far: 0
+ablation_full_no_backtrack: 2 control trials repeated, differences so far: 0
+ablation_crop_one_confirm: 60 control trials repeated, differences so far: 0
+ablation_full_one_confirm: 2 control trials repeated, differences so far: 0
+ablation_crop_no_joint: 60 control trials repeated, differences so far: 0
+rows compared: 1097 rows that differ: 0 []

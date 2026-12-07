@@ -1,0 +1,9 @@
+3795 flips
+| flipped bit is in        |   flips | next-row remainder bits keep their meaning %   | parser aligned at the start of the next row %   | of the aligned: same k in every sample of the row %   | of the aligned: same state (Sigma, Gamma) at row start %   |
+|:-------------------------|--------:|:-----------------------------------------------|:------------------------------------------------|:------------------------------------------------------|:-----------------------------------------------------------|
+| unary zero               |     819 | 41.6 [38.3, 45.0]                              | 45.2 [41.8, 48.6]                               | 92.2 [89.0, 94.5]                                     | 33.0 [28.4, 37.9]                                          |
+| terminating one          |     799 | 38.0 [34.7, 41.5]                              | 41.3 [37.9, 44.7]                               | 92.1 [88.7, 94.6]                                     | 28.2 [23.6, 33.3]                                          |
+| remainder (fixed-length) |    2172 | 90.4 [89.1, 91.6]                              | 96.0 [95.1, 96.8]                               | 94.2 [93.1, 95.1]                                     | 31.5 [29.6, 33.6]                                          |
+| ALL                      |    3795 | 68.8 [67.3, 70.3]                              | 73.5 [72.1, 74.9]                               | 93.7 [92.7, 94.5]                                     | 31.3 [29.6, 33.1]                                          |
+
+remainder flips, parser aligned: samples after the flipped one until (Sigma, Gamma, position) equal the original again for good: median 84, 90th percentile 216, max 60714

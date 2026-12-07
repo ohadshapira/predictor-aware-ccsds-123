@@ -1,0 +1,65 @@
+{
+  "args": {
+    "datasets": [
+      "indian_pines",
+      "salinas",
+      "ksc",
+      "pavia",
+      "cuprite",
+      "botswana"
+    ],
+    "scenarios": [
+      "meta1",
+      "meta2",
+      "single+meta1",
+      "single+meta2"
+    ],
+    "trials": 40,
+    "seed": 2,
+    "crop": [
+      6,
+      101,
+      101
+    ],
+    "Lmax": 10,
+    "confirm": 1,
+    "workers": 6,
+    "out": "results/E_C2_meta_step6",
+    "P": 3,
+    "step6": true,
+    "tau": null,
+    "L2max": 6,
+    "adaptive": false,
+    "no_diag": false,
+    "protected_only": false,
+    "Lsame": 2
+  },
+  "codec_params": {
+    "D": 16,
+    "omega": 4,
+    "R": 40,
+    "vmin": 6,
+    "vmax": 9,
+    "tinc_log2": 6,
+    "gamma0": 1,
+    "gamma_star": 6,
+    "kpp": 3,
+    "umax": 18,
+    "P": 3
+  },
+  "seconds": 3330.953898191452,
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.4.6",
+  "git": {
+    "commit": "036605061d3baad93bb55b813e0b760ed8178588",
+    "edac_v2_uncommitted_changes": false
+  },
+  "scenarios": {
+    "meta1": "1 bit flip in the metadata only",
+    "meta2": "2 bit flips in the metadata only",
+    "single+meta1": "1 stream flip + 1 metadata flip",
+    "single+meta2": "1 stream flip + 2 metadata flips"
+  },
+  "n_records": 1920
+}

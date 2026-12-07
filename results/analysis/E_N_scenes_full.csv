@@ -1,0 +1,25 @@
+dataset,g,exact,unrecovered,miscorrected
+botswana,several,125,0,0
+botswana,single event,250,0,0
+casi_t0180,several,123,2,0
+casi_t0180,single event,250,0,0
+cuprite,several,125,0,0
+cuprite,single event,248,0,2
+hawaii,several,124,1,0
+hawaii,single event,250,0,0
+hyperion_cuprite,several,125,0,0
+hyperion_cuprite,single event,250,0,0
+indian_pines,several,123,2,0
+indian_pines,single event,250,0,0
+ksc,several,125,0,0
+ksc,single event,250,0,0
+maine,several,125,0,0
+maine,single event,250,0,0
+pavia,several,124,1,0
+pavia,single event,249,1,0
+salinas,several,125,0,0
+salinas,single event,250,0,0
+yellowstone_sc00,several,124,1,0
+yellowstone_sc00,single event,250,0,0
+yellowstone_sc03,several,125,0,0
+yellowstone_sc03,single event,250,0,0

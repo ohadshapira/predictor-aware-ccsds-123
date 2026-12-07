@@ -1,0 +1,24 @@
+  120/1200 trials  (38s)
+  240/1200 trials  (73s)
+  360/1200 trials  (98s)
+  480/1200 trials  (112s)
+  600/1200 trials  (179s)
+  720/1200 trials  (179s)
+  840/1200 trials  (211s)
+  960/1200 trials  (255s)
+  1080/1200 trials  (282s)
+  1200/1200 trials  (311s)
+            dataset      scenario  protected   n  overhead_pct  exact      exact_ci  miscorrected miscorrected_ci  unrecovered unrecovered_ci  intact_ok  intact_ok_ci  rec_psnr_median  base_psnr_median  rec_ssim_mean  base_ssim_mean  rec_sam_mean  base_sam_mean   hyp_mean  sec_mean
+         casi_t0180 burst10_paper          1 100         7.566  0.840 [0.756,0.899]         0.010   [0.002,0.054]        0.150  [0.093,0.233]      0.000 [0.000,0.037]           71.727            57.502          0.994           0.821         0.750         20.973 431449.460     3.104
+         casi_t0180        single          1 100         7.566  1.000 [0.963,1.000]           NaN             NaN          NaN            NaN      0.000 [0.000,0.037]              inf            71.070          1.000           0.910         0.000         11.979    452.700     0.024
+         casi_t0477 burst10_paper          1 100         6.704  0.930 [0.863,0.966]         0.010   [0.002,0.054]        0.060  [0.028,0.125]      0.000 [0.000,0.037]           68.466            48.609          0.999           0.839         0.099         23.073 410426.920     2.659
+         casi_t0477        single          1 100         6.704  1.000 [0.963,1.000]           NaN             NaN          NaN            NaN      0.000 [0.000,0.037]              inf            63.365          1.000           0.906         0.000         11.922    520.440     0.023
+   hyperion_cuprite burst10_paper          1 100         7.338  0.800 [0.711,0.867]         0.020   [0.006,0.070]        0.180  [0.117,0.267]      0.000 [0.000,0.037]           73.567            66.117          1.000           0.917         0.131         13.577 468548.550     3.539
+   hyperion_cuprite        single          1 100         7.338  1.000 [0.963,1.000]           NaN             NaN          NaN            NaN      0.000 [0.000,0.037]              inf            71.838          1.000           0.937         0.000          8.415    460.190     0.019
+   hyperion_ertaale burst10_paper          1 100         6.760  0.870 [0.790,0.922]         0.030   [0.010,0.085]        0.100  [0.055,0.174]      0.000 [0.000,0.037]           75.141            63.653          1.000           0.844         0.057         16.674 350190.680     2.397
+   hyperion_ertaale        single          1 100         6.760  1.000 [0.963,1.000]           NaN             NaN          NaN            NaN      0.000 [0.000,0.037]              inf            67.037          1.000           0.909         0.000          9.711    452.750     0.019
+hyperion_lakemonona burst10_paper          1 100         6.836  0.840 [0.756,0.899]           NaN             NaN        0.160  [0.101,0.244]      0.000 [0.000,0.037]           66.240            62.757          1.000           0.855         0.211         16.916 507763.710     3.498
+hyperion_lakemonona        single          1 100         6.836  1.000 [0.963,1.000]           NaN             NaN          NaN            NaN      0.000 [0.000,0.037]              inf            67.458          1.000           0.934         0.000          8.613    480.130     0.019
+hyperion_mtsthelens burst10_paper          1 100         6.647  0.870 [0.790,0.922]         0.040   [0.016,0.098]        0.090  [0.048,0.162]      0.000 [0.000,0.037]           75.180            64.861          1.000           0.859         0.091         16.261 321173.300     2.158
+hyperion_mtsthelens        single          1 100         6.647  1.000 [0.963,1.000]           NaN             NaN          NaN            NaN      0.000 [0.000,0.037]              inf            68.352          1.000           0.923         0.000          8.894    505.630     0.020
+wrote results\E_A2_s6/trials.csv, summary.csv, manifest.json  (311s)

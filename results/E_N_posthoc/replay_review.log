@@ -1,0 +1,61 @@
+  dataset: cuprite
+  scenario: burst10
+  trial: 45
+  same_hypotheses_as_run: True
+  status: recovered
+  true_flips: [1273567, 1273576]
+  applied_flips: [[1273028, 1273030, 1273032, 1273033, 1273034, 1273036, 1273037]]
+  kinds: [None]
+  g_fail: [289]
+  n_pass: [2]
+  row_of_true_flip: 289
+  false_alarms: []
+  rows: 606
+  n_wrong_indices: 14
+  rows_with_wrong_indices: [289]
+  first_wrong_col: 441
+  ref_col: 357
+  nx: 614
+  n_wrong_samples: 8330
+  rows_with_wrong_samples: 56
+  wrong_reference_samples: 0
+  wrong_reference_low8: 0
+
+  dataset: cuprite
+  scenario: burst10_paper
+  trial: 49
+  same_hypotheses_as_run: True
+  status: recovered
+  true_flips: [1224414, 1224415, 1224417, 1224421, 1224422, 1224423]
+  applied_flips: [[1224807, 1224808, 1224811, 1224813, 1224814]]
+  kinds: [None]
+  g_fail: [290]
+  n_pass: [1]
+  row_of_true_flip: 290
+  false_alarms: []
+  rows: 606
+  n_wrong_indices: 5
+  rows_with_wrong_indices: [290]
+  first_wrong_col: 479
+  ref_col: 347
+  nx: 614
+  n_wrong_samples: 6736
+  rows_with_wrong_samples: 52
+  wrong_reference_samples: 0
+  wrong_reference_low8: 0
+
+part          dataset      scenario  trial outcome_final     outcome receiver_status  second_pass  hypotheses_tested
+full            pavia       burst10     18         exact unrecovered     unrecovered            0           25838552
+full            pavia       burst10     34         exact unrecovered     unrecovered            0           25503566
+full yellowstone_sc03    mburst3_L8     15         exact unrecovered     unrecovered            0           25904314
+full           hawaii    mburst3_L8     14         exact unrecovered     unrecovered            0           19962888
+full          salinas    mburst3_L8      8         exact unrecovered     unrecovered            0           12631860
+full            pavia burst10_paper     42         exact unrecovered     unrecovered            0           47900848
+full yellowstone_sc00 burst10_paper     24         exact unrecovered     unrecovered            0           22779318
+full yellowstone_sc00 burst10_paper     21         exact unrecovered     unrecovered            0           26051046
+full          cuprite burst10_paper      8         exact unrecovered     unrecovered            0           23651150
+full          cuprite burst10_paper     19         exact unrecovered     unrecovered            0           28684228
+full           hawaii    mburst2_L8      5         exact unrecovered     unrecovered            0           16141388
+full       casi_t0180    mburst2_L8     24         exact unrecovered     unrecovered            0           19979556
+crop     indian_pines    mburst3_L8     63         exact unrecovered     unrecovered            0            6055086
+crop            pavia    mburst3_L8     33         exact unrecovered     unrecovered            0            6014288

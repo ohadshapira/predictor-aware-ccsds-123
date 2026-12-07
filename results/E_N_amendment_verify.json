@@ -1,0 +1,16 @@
+{
+ "amendment_sha256": "d26265c54a4a665288c80e07eae3acecc4fd796dcae18d33f7c67d4357c212ad",
+ "trials": {
+  "crop": 761,
+  "full": 30,
+  "ablation_crop_no_diag": 60,
+  "ablation_full_no_diag": 2,
+  "ablation_crop_no_backtrack": 60,
+  "ablation_full_no_backtrack": 2,
+  "ablation_crop_one_confirm": 60,
+  "ablation_full_one_confirm": 2,
+  "ablation_crop_no_joint": 60
+ },
+ "rows": 1097,
+ "differences": []
+}

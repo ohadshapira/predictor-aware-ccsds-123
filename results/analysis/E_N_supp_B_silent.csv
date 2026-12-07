@@ -1,0 +1,3 @@
+dataset,scenario,trial,outcome,outcome_v,receiver_status,receiver_status_v,hypotheses_tested,hypotheses_tested_v,rec_psnr_db,rec_psnr_db_v,base_psnr_db,rec_frac_wrong,rec_frac_wrong_v,base_frac_wrong
+cuprite,burst10,45,miscorrected,miscorrected,recovered,recovered,1891840,1891840,80.32156511356206,80.32156511356206,83.40344231830946,0.0223874178948839,0.0223874178948839,0.0110673933842895
+cuprite,burst10_paper,49,miscorrected,miscorrected,recovered,recovered,457728,457728,82.15950917411467,82.15950917411467,83.46091311768669,0.0181034390083959,0.0181034390083959,0.0142467829844873

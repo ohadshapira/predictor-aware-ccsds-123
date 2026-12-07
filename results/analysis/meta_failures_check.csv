@@ -1,0 +1,6 @@
+dataset,scenario,trial,outcome_with_meta_errors,exact_with_clean_metadata
+indian_pines,single+meta2,69,unrecovered,1
+ksc,single+meta2,42,unrecovered,1
+pavia,single+meta2,25,unrecovered,1
+cuprite,single+meta1,96,unrecovered,0
+botswana,single+meta2,70,miscorrected,1

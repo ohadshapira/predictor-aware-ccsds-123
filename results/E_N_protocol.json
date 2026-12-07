@@ -1,0 +1,145 @@
+{
+ "frozen_at": "2026-11-30T11:32:14",
+ "seeds": {
+  "crop": 51,
+  "full": 61
+ },
+ "seeds_used_before": [
+  1,
+  2,
+  3,
+  5,
+  7,
+  11,
+  21,
+  31,
+  41,
+  77
+ ],
+ "receiver": {
+  "step6": "protected_only",
+  "tau": null,
+  "L2max": 6,
+  "Lsame": 2,
+  "diag": "auto",
+  "_backtrack": 2,
+  "_bt_budget": 20000000,
+  "_two_pass": true
+ },
+ "confirm": 2,
+ "codec": {
+  "D": 16,
+  "omega": 4,
+  "R": 40,
+  "vmin": 6,
+  "vmax": 9,
+  "tinc_log2": 6,
+  "gamma0": 1,
+  "gamma_star": 6,
+  "kpp": 3,
+  "umax": 18,
+  "P": 3,
+  "crc_width": 24,
+  "crc_poly": 8801531,
+  "ref_bits": 8
+ },
+ "scenes_full": {
+  "indian_pines": 145,
+  "salinas": 217,
+  "botswana": 256,
+  "hyperion_cuprite": 256,
+  "casi_t0180": 405,
+  "ksc": 614,
+  "hawaii": 614,
+  "cuprite": 614,
+  "yellowstone_sc00": 677,
+  "yellowstone_sc03": 680,
+  "maine": 680,
+  "pavia": 715
+ },
+ "variants": {
+  "no_diag": {
+   "change": {
+    "diag": false
+   },
+   "confirm": 2
+  },
+  "no_backtrack": {
+   "change": {
+    "_backtrack": 0
+   },
+   "confirm": 2
+  },
+  "one_confirm": {
+   "change": {
+    "_two_pass": false
+   },
+   "confirm": 1
+  },
+  "no_joint": {
+   "change": {
+    "step6": false
+   },
+   "confirm": 2
+  }
+ },
+ "rules": [
+  "every job is run once; a crashed job is repeated with the same seed and reported",
+  "no change of the code, the settings or the job list after this file is written",
+  "no trial, scene or scenario is excluded; all scenarios are reported, also if they are worse than before",
+  "exact, silent (miscorrected) and detected (unrecovered) outcomes are reported separately with Wilson intervals",
+  "the 12 full-width scenes are those of the previous run (not chosen independently of its results)",
+  "the record (24+8) was chosen on old seeds; its choice is not revised on the new seeds"
+ ],
+ "code_sha256": {
+  "edac_v2/codec.py": "c0c75d29ed17afd2cf43229c27cb24c1bd82f6fe826ce87d7b7f989b20707e7e",
+  "edac_v2/recover.py": "29646314d41e56b5010fd0cb21bc65bf74684d2c11a5fb45b530f9de122aa49d",
+  "edac_v2/backtrack.py": "a10681bb92a55644b9b844bc84fe8a49e43459da5010189773a6470185b20922",
+  "edac_v2/experiment.py": "dfaf31cde7bfa273230aea8ea873a0a6aad80bcf61a7eef7995e3dc76887f95c",
+  "edac_v2/metadata.py": "7e1fb08559d4c81baa3d91d7600f3cafa5cb75d15f25affa92c4dac51fc58efa",
+  "edac_v2/stream.py": "2a2727dca7f080adec82ffaae7c167a2a6d084c8f1bd98c226697e432aa88819",
+  "edac_v2/errors.py": "94e6e7ba950d51c99e41f69e9d7c1d78a4a97b7fa5f3f9e086c197896fa050a5",
+  "edac_v2/data.py": "701b71ec1ec0347efed5a0cc23b2d6bf4a8191b1091d421e7e293701e4eb2642",
+  "edac_v2/metrics.py": "6a015762b338f4170a7796b651816764ad7cac524f08280abbe6903aa454717d",
+  "CEAS/tools/run_final.py": "695274327780303f2b90925ff690e1276a761e1dc6dda0569804e12f941fa2b3",
+  "CEAS/tools/run_final2.py": "73b4950dfe766c2d6758cb8d252ecb559d706720fb01ad34a34d93ba0d4e4562"
+ },
+ "jobs": {
+  "crop": {
+   "n": 11000,
+   "sha256": "9ba4b2800b8cf4e3751cefa01209ea8873e536278dca130470e323b1b7884c51"
+  },
+  "full": {
+   "n": 4500,
+   "sha256": "3bfbbe4bf5473e10857089e188386fda195c77361ada3310bb83193edefcd929"
+  },
+  "ablation_crop_no_diag": {
+   "n": 2400,
+   "sha256": "93aaaf4cdc8df57c15e84101de7740a617fca99675c3703309ee6aa0c64d2385"
+  },
+  "ablation_full_no_diag": {
+   "n": 300,
+   "sha256": "1c209333692e64368da15202699eb4ca14beabcc373ed4505f4b25b734db9bf9"
+  },
+  "ablation_crop_no_backtrack": {
+   "n": 2400,
+   "sha256": "5a9a1152593a6358bf9ff6dafa9d2bf37d1d040a149a08f9fd8b0a0d46629425"
+  },
+  "ablation_full_no_backtrack": {
+   "n": 300,
+   "sha256": "d30943431d99f9edf2fc0cb1cc418b20b51cfa1e6a01f2633a5adcf7985840e3"
+  },
+  "ablation_crop_one_confirm": {
+   "n": 2400,
+   "sha256": "d55fc41e43b4fac095fab3ee535a98b2b941f3d141f97b13dfac3891c8972215"
+  },
+  "ablation_full_one_confirm": {
+   "n": 300,
+   "sha256": "1b1582a2a8fa04528830679ae05b0f697599f2fe892b4de6482a34415e9493b0"
+  },
+  "ablation_crop_no_joint": {
+   "n": 2400,
+   "sha256": "a270c9c0286bd5546a06631f35549dc35066d80f874a34950b4cdb5d4d53cd66"
+  }
+ }
+}

@@ -1,0 +1,2586 @@
+{
+ "written_at": "2026-12-02T12:22:16",
+ "statement": "This addendum was written on 2 December 2026, after the results of the final run (results/E_N_protocol.json, results/E_N_amendment.json) were known, and before any trial of Experiment A or Experiment B was run.",
+ "protocol": {
+  "file": "results/E_N_protocol.json",
+  "sha256": "d1253dd1d3d604f112d1626cc1f12edcaa604283d5a04d525769ad39789d9662"
+ },
+ "amendment": {
+  "file": "results/E_N_amendment.json",
+  "sha256": "d26265c54a4a665288c80e07eae3acecc4fd796dcae18d33f7c67d4357c212ad",
+  "note": "edac_v2/recover.py is the corrected file of the amendment (check for zero); no other change"
+ },
+ "frozen_results": {
+  "file": "results/E_N_frozen_results.sha256",
+  "n_files": 227,
+  "sha256": "5b1b081b727b59abe5056fdfc4e4d12761043f747e945a898c4176f252db1bf6"
+ },
+ "experiment_A": {
+  "purpose": "The twelve full-width scenes of the final run were chosen without a recorded criterion. The other seven of the 19 scenes were never run at the full width. This run covers them.",
+  "receiver": "the final receiver, unchanged, with protected records (run_final2.BASE, two confirmation rows)",
+  "design": "identical to the full-width run: crops of six bands and 101 rows of the full scene width; per scene 50 trials each for one bit flip, bursts of 4, 8 and 10 bits and the burst of the submitted model; 25 trials each for 2, 3 and 5 independent flips and for two and three bursts of 8 bits; 375 trials per scene, 2,625 in all",
+  "scenes": {
+   "yellowstone_sc10": 677,
+   "yellowstone_sc11": 677,
+   "yellowstone_sc18": 677,
+   "casi_t0477": 406,
+   "hyperion_ertaale": 256,
+   "hyperion_lakemonona": 256,
+   "hyperion_mtsthelens": 256
+  },
+  "seed": 71,
+  "output": "results/E_N_supp_A_full",
+  "n_trials": 2625,
+  "jobs_sha256": "8e85e77a985d8b2c40cf76635d962dc78d343224dd0ea6f5dfc0d4fcad6cccb1",
+  "job_list": [
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc10",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc11",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc18",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0477",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 14,
+    "shape": [
+     6,
+     101,
+     406
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_ertaale",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 16,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_lakemonona",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 17,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "single",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "burst4",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "burst8",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "burst10",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "burst10_paper",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "k2",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "k3",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "k5",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "mburst2_L8",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_mtsthelens",
+    "scenario": "mburst3_L8",
+    "seed": 71,
+    "ds_index": 18,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 2,
+    "trials": "0-24"
+   }
+  ],
+  "reporting_rules": [
+   "Per scene and in total: exact recoveries with Wilson 95% intervals, silent and detected failures, median overhead, mean hypotheses, median and longest time.",
+   "The received streams of the single-flip trials are also decoded without the recovery, to count the flips that desynchronize the entropy decoder, as in Section 3.1.",
+   "Every silent failure is analysed as in Section 3.9: whether the wrong indices are confined to the failing row; their position relative to the reference column; the number of wrong samples and rows; the number of admissible hypotheses of the shortest length; PSNR and share of wrong samples with and without recovery.",
+   "The abstract, the conclusions and Table 10 will give the full-width totals over all 19 scenes. Section 3.6, Table 7 and the Online Resource keep the twelve scenes of the final run and the seven scenes of this run separate."
+  ]
+ },
+ "experiment_B": {
+  "purpose": "Section 3.7 says that the receiver with one confirmation row was not run on the trials with several errors at the full width or on the two trials with silent failures. This run closes that gap.",
+  "variant": {
+   "name": "one_confirm",
+   "change": {
+    "_two_pass": false
+   },
+   "confirm": 1,
+   "description": "One confirmation row, without the second pass, exactly as in Table 8 (run_final2.VARIANTS, the code of that comparison)"
+  },
+  "trials": "all full-width trials of the final run that this variant has not seen, with the same crops and errors (seed 61): Set A, the 1,500 trials with several errors; Set B, the 2,700 trials with one cluster (600 single flips, 600 bursts of 4 bits, 600 bursts of 8 bits, the other 300 bursts of 10 bits (trials 25-49), 600 bursts of the submitted model)",
+  "reused": {
+   "file": "results/E_N_ablation_full_one_confirm/trials.csv",
+   "n_trials": 300,
+   "sha256": "681c36b44ba7e5b7557033a7cf53ca060f81612777e2285c035cefbe1b3f9f4d",
+   "note": "the 300 bursts of 10 bits (trials 0-24 per scene) are reused and not run again"
+  },
+  "seed": 61,
+  "seed_note": "the seed of the full-width run of the final run, so that the trials are identical",
+  "output": "results/E_N_supp_B_full_one_confirm",
+  "n_trials": 4200,
+  "jobs_sha256": "34760dd043a646a03ae7fc4b9d1da45e3052127dff245b14869391acd396bb6f",
+  "job_list": [
+   {
+    "dataset": "indian_pines",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "indian_pines",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 0,
+    "shape": [
+     6,
+     101,
+     145
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "salinas",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 1,
+    "shape": [
+     6,
+     101,
+     217
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "botswana",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 2,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hyperion_cuprite",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 3,
+    "shape": [
+     6,
+     101,
+     256
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "casi_t0180",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 4,
+    "shape": [
+     6,
+     101,
+     405
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "ksc",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 5,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "hawaii",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 6,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "cuprite",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 7,
+    "shape": [
+     6,
+     101,
+     614
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc00",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 8,
+    "shape": [
+     6,
+     101,
+     677
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "yellowstone_sc03",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 9,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "maine",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 10,
+    "shape": [
+     6,
+     101,
+     680
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "single",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "burst4",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "burst8",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "burst10",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "25-49"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "burst10_paper",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-49"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "k2",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "k3",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "k5",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "mburst2_L8",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   },
+   {
+    "dataset": "pavia",
+    "scenario": "mburst3_L8",
+    "seed": 61,
+    "ds_index": 11,
+    "shape": [
+     6,
+     101,
+     715
+    ],
+    "confirm": 1,
+    "trials": "0-24"
+   }
+  ],
+  "reporting_rules": [
+   "Primary outcome: exact recoveries, paired with the final receiver on identical trials. Report lost and gained recoveries, silent and detected failures and mean hypotheses, per type of error and for all 4,500 trials.",
+   "The exact two-sided McNemar p value may be given, as in Table 8, because this variant was run again and can win or lose.",
+   "The outcome of the two silent-failure trials under the variant is stated.",
+   "No test decides anything. The receiver is not changed."
+  ]
+ },
+ "seeds_used_before": [
+  1,
+  2,
+  3,
+  5,
+  7,
+  11,
+  21,
+  31,
+  41,
+  51,
+  61,
+  77
+ ],
+ "running": "run_addendum.py run, A and B in one pool of 9 workers (as the final run); resumable; logged to files",
+ "analysis": "CEAS/tools/analyze_addendum.py (written before the first trial; its SHA-256 is below)",
+ "rules": [
+  "Every outcome of the two experiments is reported, whatever it is.",
+  "The receiver code is not changed because of the outcomes. No setting is chosen again.",
+  "No trial is dropped or repeated because of its outcome. No scene and no type of error is excluded.",
+  "Partial outcomes are not looked at in order to change anything.",
+  "If a trial crashes, the run stops. The crash is reported as a deviation from this addendum; nothing is patched or run again before the authors decide.",
+  "The result files of the final run, of the record comparison and of the development experiments are not changed or regenerated (results/E_N_frozen_results.sha256)."
+ ],
+ "code_sha256": {
+  "edac_v2/codec.py": "c0c75d29ed17afd2cf43229c27cb24c1bd82f6fe826ce87d7b7f989b20707e7e",
+  "edac_v2/recover.py": "346cad6b2be42953ff72a0dd584f5246fed4e7e1d44e253bc10c511e0e010389",
+  "edac_v2/backtrack.py": "a10681bb92a55644b9b844bc84fe8a49e43459da5010189773a6470185b20922",
+  "edac_v2/experiment.py": "dfaf31cde7bfa273230aea8ea873a0a6aad80bcf61a7eef7995e3dc76887f95c",
+  "edac_v2/metadata.py": "7e1fb08559d4c81baa3d91d7600f3cafa5cb75d15f25affa92c4dac51fc58efa",
+  "edac_v2/stream.py": "2a2727dca7f080adec82ffaae7c167a2a6d084c8f1bd98c226697e432aa88819",
+  "edac_v2/errors.py": "94e6e7ba950d51c99e41f69e9d7c1d78a4a97b7fa5f3f9e086c197896fa050a5",
+  "edac_v2/data.py": "701b71ec1ec0347efed5a0cc23b2d6bf4a8191b1091d421e7e293701e4eb2642",
+  "edac_v2/metrics.py": "6a015762b338f4170a7796b651816764ad7cac524f08280abbe6903aa454717d",
+  "CEAS/tools/run_final.py": "695274327780303f2b90925ff690e1276a761e1dc6dda0569804e12f941fa2b3",
+  "CEAS/tools/run_final2.py": "73b4950dfe766c2d6758cb8d252ecb559d706720fb01ad34a34d93ba0d4e4562",
+  "CEAS/tools/run_addendum.py": "bf68d8c0d8f1ee277b13a135f4f14bac69e72199133c9bd12452c588bbaa2fc0",
+  "CEAS/tools/analyze_addendum.py": "a2a7892dc3f2a47805e17f887079fd438ca82c63163f2db2893c3df9cd5852c6",
+  "CEAS/tools/analyze_final2.py": "5b15bd9877069d0737eaf2cdf2037f862ba0b2161b09d88eaefd1e29c0b25ae2",
+  "CEAS/tools/posthoc_final2.py": "572eeb8d79bee04e7f9a473c34d36a21588e30027a61ad864174709b7010ac5d"
+ }
+}

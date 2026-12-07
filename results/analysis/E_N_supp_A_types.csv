@@ -1,0 +1,411 @@
+group,width,n,exact,exact_pct,ci_lo,ci_hi,silent,silent_ci_hi,detected,budget,reported_but_correct,overhead_median_pct,overhead_median_of_scene_medians_pct,hyp_mean,time_median_s,time_max_s,second_pass,backtracked,scenario,dataset
+seven scenes (supplementary run),256 406 677,350,350,100.0,98.9143164625075,99.99999999999997,0,1.0856835374924825,0,0.0,0.0,1.7640714649612335,1.5888905380749843,1857.9485714285715,0.1776416301727295,0.9077372550964355,0.0,0.0,single,
+seven scenes (supplementary run),256 406 677,350,350,100.0,98.9143164625075,99.99999999999997,0,1.0856835374924825,0,0.0,0.0,1.7640714649612335,1.5888905380749843,16272.182857142858,0.6862938404083252,4.368030071258545,0.0,0.0,burst4,
+seven scenes (supplementary run),256 406 677,350,350,100.0,98.9143164625075,99.99999999999997,0,1.0856835374924825,0,0.0,0.0,1.7640714649612335,1.5888905380749843,293701.3914285714,10.45165741443634,256.00106406211853,0.0,1.0,burst8,
+seven scenes (supplementary run),256 406 677,350,350,100.0,98.9143164625075,99.99999999999997,0,1.0856835374924825,0,0.0,0.0,1.7640714649612335,1.5888905380749843,1278628.9057142858,42.14327561855316,1513.0548689365387,0.0,6.0,burst10,
+seven scenes (supplementary run),256 406 677,350,350,100.0,98.9143164625075,99.99999999999997,0,1.0856835374924825,0,0.0,0.0,1.7640714649612335,1.5888905380749843,773173.5542857143,24.093811511993405,300.5379023551941,0.0,2.0,burst10_paper,
+seven scenes (supplementary run),256 406 677,175,175,100.0,97.85195390781564,100.0,0,2.148046092184369,0,0.0,0.0,1.678486702978483,1.5734323609079952,52296.69714285714,0.3022413253784179,331.28276109695435,0.0,0.0,k2,
+seven scenes (supplementary run),256 406 677,175,174,99.42857142857143,96.8345857591291,99.89906010402579,0,2.148046092184369,1,0.0,0.0,1.678486702978483,1.5734323609079952,364051.72,0.4538037776947021,1209.9535717964172,1.0,0.0,k3,
+seven scenes (supplementary run),256 406 677,175,174,99.42857142857143,96.8345857591291,99.89906010402579,0,2.148046092184369,1,0.0,0.0,1.678486702978483,1.5734323609079952,632328.3028571429,0.7597403526306152,1966.8525450229645,3.0,0.0,k5,
+seven scenes (supplementary run),256 406 677,175,173,98.85714285714286,95.92930545274383,99.68603236575031,0,2.148046092184369,2,0.0,0.0,1.678486702978483,1.5734323609079952,797797.4342857143,27.786987781524655,1220.792802810669,0.0,1.0,mburst2_L8,
+seven scenes (supplementary run),256 406 677,175,174,99.42857142857143,96.8345857591291,99.89906010402579,0,2.148046092184369,1,0.0,0.0,1.678486702978483,1.5734323609079952,1088994.1657142858,41.3961489200592,2132.4689950942998,2.0,0.0,mburst3_L8,
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,casi_t0477
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,casi_t0477
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,casi_t0477
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,casi_t0477
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,casi_t0477
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,casi_t0477
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,casi_t0477
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,casi_t0477
+seven scenes (supplementary run),,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,casi_t0477
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,casi_t0477
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_ertaale
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_ertaale
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_ertaale
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_ertaale
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_ertaale
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_ertaale
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_ertaale
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_ertaale
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hyperion_ertaale
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_ertaale
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_lakemonona
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_lakemonona
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_lakemonona
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_lakemonona
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_lakemonona
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_lakemonona
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_lakemonona
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_lakemonona
+seven scenes (supplementary run),,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,hyperion_lakemonona
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_lakemonona
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_mtsthelens
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_mtsthelens
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_mtsthelens
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_mtsthelens
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_mtsthelens
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_mtsthelens
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_mtsthelens
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_mtsthelens
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hyperion_mtsthelens
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_mtsthelens
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc10
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc10
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc10
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc10
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc10
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc10
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc10
+seven scenes (supplementary run),,25,24,96.0,,,0,,1,,,,,,,,,,k5,yellowstone_sc10
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc10
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc10
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc11
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc11
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc11
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc11
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc11
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc11
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc11
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc11
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc11
+seven scenes (supplementary run),,25,24,96.0,,,0,,1,,,,,,,,,,mburst3_L8,yellowstone_sc11
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc18
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc18
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc18
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc18
+seven scenes (supplementary run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc18
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc18
+seven scenes (supplementary run),,25,24,96.0,,,0,,1,,,,,,,,,,k3,yellowstone_sc18
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc18
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc18
+seven scenes (supplementary run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc18
+twelve scenes (final run),145 217 256 405 614 677 680 715,600,600,100.0,99.36380666717895,100.0,0,0.6361933328210577,0,0.0,0.0,1.7512870447295898,1.7129530645854838,2151.0783333333334,0.21478068828582758,1.065928936004639,0.0,0.0,single,
+twelve scenes (final run),145 217 256 405 614 677 680 715,600,600,100.0,99.36380666717895,100.0,0,0.6361933328210577,0,0.0,0.0,1.7512870447295898,1.7129530645854838,18274.786666666667,1.0596405267715454,7.397295475006103,0.0,0.0,burst4,
+twelve scenes (final run),145 217 256 405 614 677 680 715,600,600,100.0,99.36380666717895,100.0,0,0.6361933328210577,0,0.0,0.0,1.7512870447295898,1.7129530645854838,319003.73333333334,15.35976505279541,148.59885144233704,0.0,0.0,burst8,
+twelve scenes (final run),145 217 256 405 614 677 680 715,600,598,99.66666666666667,98.79283904323898,99.90854224615877,1,0.9379799586568826,1,0.0,0.0,1.7512870447295898,1.7129530645854838,1352359.275,56.102922439575195,2965.501137971878,0.0,2.0,burst10,
+twelve scenes (final run),145 217 256 405 614 677 680 715,600,599,99.83333333333333,99.06202004134312,99.97057393694524,1,0.9379799586568826,0,0.0,0.0,1.7512870447295898,1.7129530645854838,938464.655,25.133214831352234,1710.4647452831268,0.0,5.0,burst10_paper,
+twelve scenes (final run),145 217 256 405 614 677 680 715,300,300,100.0,98.73565700022642,99.99999999999999,0,1.264342999773566,0,0.0,0.0,1.7307861711652435,1.7218438827821485,100913.35333333333,0.3974353075027466,1668.9311573505402,1.0,0.0,k2,
+twelve scenes (final run),145 217 256 405 614 677 680 715,300,300,100.0,98.73565700022642,99.99999999999999,0,1.264342999773566,0,0.0,0.0,1.7307861711652435,1.7218438827821485,87130.52333333333,0.556252121925354,399.4589524269104,1.0,0.0,k3,
+twelve scenes (final run),145 217 256 405 614 677 680 715,300,298,99.33333333333333,97.60219257685385,99.81698899670289,0,1.264342999773566,2,0.0,0.0,1.7307861711652435,1.7218438827821485,729289.2766666666,1.1147511005401611,2203.2748210430145,5.0,0.0,k5,
+twelve scenes (final run),145 217 256 405 614 677 680 715,300,298,99.33333333333333,97.60219257685385,99.81698899670289,0,1.264342999773566,2,0.0,0.0,1.7307861711652435,1.7218438827821485,954487.6766666666,33.57256639003754,2411.5737130641937,2.0,2.0,mburst2_L8,
+twelve scenes (final run),145 217 256 405 614 677 680 715,300,297,99.0,97.10159953649371,99.65934432372818,0,1.264342999773566,3,0.0,0.0,1.7307861711652435,1.7218438827821485,1185680.4633333334,54.73875653743744,1163.7192420959473,1.0,3.0,mburst3_L8,
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,botswana
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,botswana
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,botswana
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,botswana
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,botswana
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,botswana
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,botswana
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,botswana
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,botswana
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,botswana
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,casi_t0180
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,casi_t0180
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,casi_t0180
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,casi_t0180
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,casi_t0180
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,casi_t0180
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,casi_t0180
+twelve scenes (final run),,25,24,96.0,,,0,,1,,,,,,,,,,k5,casi_t0180
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,casi_t0180
+twelve scenes (final run),,25,24,96.0,,,0,,1,,,,,,,,,,mburst3_L8,casi_t0180
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,cuprite
+twelve scenes (final run),,50,49,98.0,,,1,,0,,,,,,,,,,burst10,cuprite
+twelve scenes (final run),,50,49,98.0,,,1,,0,,,,,,,,,,burst10_paper,cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,hawaii
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hawaii
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hawaii
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hawaii
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hawaii
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,hawaii
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,hawaii
+twelve scenes (final run),,25,24,96.0,,,0,,1,,,,,,,,,,k5,hawaii
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hawaii
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hawaii
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hyperion_cuprite
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_cuprite
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,indian_pines
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,indian_pines
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,indian_pines
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,indian_pines
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,indian_pines
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,indian_pines
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,indian_pines
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,indian_pines
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,indian_pines
+twelve scenes (final run),,25,23,92.0,,,0,,2,,,,,,,,,,mburst3_L8,indian_pines
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,ksc
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,ksc
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,ksc
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,ksc
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,ksc
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,ksc
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,ksc
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,ksc
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,ksc
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,ksc
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,maine
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,maine
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,maine
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,maine
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,maine
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,maine
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,maine
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,maine
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,maine
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,maine
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,pavia
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,pavia
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,pavia
+twelve scenes (final run),,50,49,98.0,,,0,,1,,,,,,,,,,burst10,pavia
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,pavia
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,pavia
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,pavia
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,pavia
+twelve scenes (final run),,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,pavia
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,pavia
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,salinas
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,salinas
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,salinas
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,salinas
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,salinas
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,salinas
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,salinas
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,salinas
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,salinas
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,salinas
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc00
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc00
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc00
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc00
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc00
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc00
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc00
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc00
+twelve scenes (final run),,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,yellowstone_sc00
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc00
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc03
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc03
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc03
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc03
+twelve scenes (final run),,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc03
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc03
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc03
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc03
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc03
+twelve scenes (final run),,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc03
+all 19 scenes,145 217 256 405 406 614 677 680 715,950,950,100.0,99.59724969009528,99.99999999999999,0,0.40275030990470534,0,0.0,0.0,1.7512870447295898,1.6495844568925024,2043.0831578947368,0.20348441600799555,1.065928936004639,0.0,0.0,single,
+all 19 scenes,145 217 256 405 406 614 677 680 715,950,950,100.0,99.59724969009528,99.99999999999999,0,0.40275030990470534,0,0.0,0.0,1.7512870447295898,1.6495844568925024,17536.985263157894,0.9643422365188599,7.397295475006103,0.0,0.0,burst4,
+all 19 scenes,145 217 256 405 406 614 677 680 715,950,950,100.0,99.59724969009528,99.99999999999999,0,0.40275030990470534,0,0.0,0.0,1.7512870447295898,1.6495844568925024,309681.8178947368,13.787940979003906,256.00106406211853,0.0,1.0,burst8,
+all 19 scenes,145 217 256 405 406 614 677 680 715,950,948,99.78947368421052,99.23564454740547,99.94224830188942,1,0.5938452589884022,1,0.0,0.0,1.7512870447295898,1.6495844568925024,1325195.454736842,51.958192229270935,2965.501137971878,0.0,8.0,burst10,
+all 19 scenes,145 217 256 405 406 614 677 680 715,950,949,99.89473684210526,99.40615474101158,99.98141652868348,1,0.5938452589884022,0,0.0,0.0,1.7512870447295898,1.6495844568925024,877567.9336842105,24.84832739830017,1710.4647452831268,0.0,7.0,burst10_paper,
+all 19 scenes,145 217 256 405 406 614 677 680 715,475,475,100.0,99.1977305229955,100.0,0,0.8022694770045042,0,0.0,0.0,1.713468968822499,1.6670162540961904,83001.95368421053,0.3790078163146972,1668.9311573505402,1.0,0.0,k2,
+all 19 scenes,145 217 256 405 406 614 677 680 715,475,474,99.78947368421052,98.8172276477147,99.96282822044711,0,0.8022694770045042,1,0.0,0.0,1.713468968822499,1.6670162540961904,189154.12210526314,0.5225467681884766,1209.9535717964172,2.0,0.0,k3,
+all 19 scenes,145 217 256 405 406 614 677 680 715,475,472,99.36842105263158,98.15972420986171,99.7849823486328,0,0.8022694770045042,3,0.0,0.0,1.713468968822499,1.6670162540961904,693566.812631579,1.0527796745300293,2203.2748210430145,8.0,0.0,k5,
+all 19 scenes,145 217 256 405 406 614 677 680 715,475,471,99.15789473684211,97.8549782524851,99.67205365117573,0,0.8022694770045042,4,0.0,0.0,1.713468968822499,1.6670162540961904,896759.692631579,31.237192630767822,2411.5737130641937,2.0,3.0,mburst2_L8,
+all 19 scenes,145 217 256 405 406 614 677 680 715,475,471,99.15789473684211,97.8549782524851,99.67205365117573,0,0.8022694770045042,4,0.0,0.0,1.713468968822499,1.6670162540961904,1150059.1957894736,48.79578542709351,2132.4689950942998,3.0,3.0,mburst3_L8,
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,botswana
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,botswana
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,botswana
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,botswana
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,botswana
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,botswana
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,botswana
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,botswana
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,botswana
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,botswana
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,casi_t0180
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,casi_t0180
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,casi_t0180
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,casi_t0180
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,casi_t0180
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,casi_t0180
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,casi_t0180
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,k5,casi_t0180
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,casi_t0180
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,mburst3_L8,casi_t0180
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,casi_t0477
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,casi_t0477
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,casi_t0477
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,casi_t0477
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,casi_t0477
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,casi_t0477
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,casi_t0477
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,casi_t0477
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,casi_t0477
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,casi_t0477
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,cuprite
+all 19 scenes,,50,49,98.0,,,1,,0,,,,,,,,,,burst10,cuprite
+all 19 scenes,,50,49,98.0,,,1,,0,,,,,,,,,,burst10_paper,cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,hawaii
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hawaii
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hawaii
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hawaii
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hawaii
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,hawaii
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,hawaii
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,k5,hawaii
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hawaii
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hawaii
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hyperion_cuprite
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_cuprite
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_ertaale
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_ertaale
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_ertaale
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_ertaale
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_ertaale
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_ertaale
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_ertaale
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_ertaale
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hyperion_ertaale
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_ertaale
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_lakemonona
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_lakemonona
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_lakemonona
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_lakemonona
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_lakemonona
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_lakemonona
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_lakemonona
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_lakemonona
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,hyperion_lakemonona
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_lakemonona
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,hyperion_mtsthelens
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,hyperion_mtsthelens
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,hyperion_mtsthelens
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,hyperion_mtsthelens
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,hyperion_mtsthelens
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,hyperion_mtsthelens
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,hyperion_mtsthelens
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,hyperion_mtsthelens
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,hyperion_mtsthelens
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,hyperion_mtsthelens
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,indian_pines
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,indian_pines
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,indian_pines
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,indian_pines
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,indian_pines
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,indian_pines
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,indian_pines
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,indian_pines
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,indian_pines
+all 19 scenes,,25,23,92.0,,,0,,2,,,,,,,,,,mburst3_L8,indian_pines
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,ksc
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,ksc
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,ksc
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,ksc
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,ksc
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,ksc
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,ksc
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,ksc
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,ksc
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,ksc
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,maine
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,maine
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,maine
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,maine
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,maine
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,maine
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,maine
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,maine
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,maine
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,maine
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,pavia
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,pavia
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,pavia
+all 19 scenes,,50,49,98.0,,,0,,1,,,,,,,,,,burst10,pavia
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,pavia
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,pavia
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,pavia
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,pavia
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,pavia
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,pavia
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,salinas
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,salinas
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,salinas
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,salinas
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,salinas
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,salinas
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,salinas
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,salinas
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,salinas
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,salinas
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc00
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc00
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc00
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc00
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc00
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc00
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc00
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc00
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,mburst2_L8,yellowstone_sc00
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc00
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc03
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc03
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc03
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc03
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc03
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc03
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc03
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc03
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc03
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc03
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc10
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc10
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc10
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc10
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc10
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc10
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc10
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,k5,yellowstone_sc10
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc10
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc10
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc11
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc11
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc11
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc11
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc11
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc11
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k3,yellowstone_sc11
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc11
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc11
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,mburst3_L8,yellowstone_sc11
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,single,yellowstone_sc18
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst4,yellowstone_sc18
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst8,yellowstone_sc18
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10,yellowstone_sc18
+all 19 scenes,,50,50,100.0,,,0,,0,,,,,,,,,,burst10_paper,yellowstone_sc18
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k2,yellowstone_sc18
+all 19 scenes,,25,24,96.0,,,0,,1,,,,,,,,,,k3,yellowstone_sc18
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,k5,yellowstone_sc18
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst2_L8,yellowstone_sc18
+all 19 scenes,,25,25,100.0,,,0,,0,,,,,,,,,,mburst3_L8,yellowstone_sc18

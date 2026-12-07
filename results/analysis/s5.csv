@@ -1,0 +1,8 @@
+scenario,n,in_last_3_rows
+burst10,7,3
+burst10_paper,31,6
+burst4,1,0
+burst8,9,1
+k5,1,0
+mburst2_L8,1,0
+mburst3_L8,8,0

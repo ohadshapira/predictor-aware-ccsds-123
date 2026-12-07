@@ -1,0 +1,170 @@
+=== final run, all scenarios (correct = exact, or intact for metadata-only errors)
+      run  protected      scenario    n  correct  correct_pct  ci_lo  ci_hi  silent  silent_ci_hi  detected  damaged  reported_but_correct  budget
+E_N_crop          0  single+meta1  600      595        99.17  98.06  99.64       0          0.64         5        0                     0       0
+E_N_crop          0  single+meta2  600      583        97.17  95.51  98.22       0          0.64        17        0                     4       0
+E_N_crop          0         meta1  600      599        99.83  99.06  99.97       0          0.64         1        1                     2       0
+E_N_crop          0         meta2  600      599        99.83  99.06  99.97       1          0.94         0        1                     4       0
+E_N_crop          1        single 1900     1900       100.00  99.80 100.00       0          0.20         0        0                     0       0
+E_N_crop          1        burst4  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1        burst8  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1       burst10  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1 burst10_paper 1900     1900       100.00  99.80 100.00       0          0.20         0        0                     0       0
+E_N_crop          1            k2  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1            k3  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1            k5  600      599        99.83  99.06  99.97       0          0.64         1        0                     0       0
+E_N_crop          1    mburst2_L8  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1    mburst3_L8  600      593        98.83  97.61  99.43       0          0.64         7        0                     0       0
+E_N_crop          1  single+meta1  600      599        99.83  99.06  99.97       0          0.64         1        0                     0       0
+E_N_crop          1  single+meta2  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1         meta1  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_crop          1         meta2  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_full          1        single  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_full          1        burst4  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_full          1        burst8  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_N_full          1       burst10  600      598        99.67  98.79  99.91       1          0.94         1        0                     0       0
+E_N_full          1 burst10_paper  600      599        99.83  99.06  99.97       1          0.94         0        0                     0       0
+E_N_full          1            k2  300      300       100.00  98.74 100.00       0          1.26         0        0                     0       0
+E_N_full          1            k3  300      300       100.00  98.74 100.00       0          1.26         0        0                     0       0
+E_N_full          1            k5  300      298        99.33  97.60  99.82       0          1.26         2        0                     0       0
+E_N_full          1    mburst2_L8  300      298        99.33  97.60  99.82       0          1.26         2        0                     0       0
+E_N_full          1    mburst3_L8  300      297        99.00  97.10  99.66       0          1.26         3        0                     0       0
+
+=== previous run (old seeds, for comparison only)
+              run  protected      scenario    n  correct  correct_pct  ci_lo  ci_hi  silent  silent_ci_hi  detected  damaged  reported_but_correct  budget
+E_M_final24_crop          0  single+meta1  600      596        99.33  98.30  99.74       0          0.64         4        0                     2       0
+E_M_final24_crop          0  single+meta2  600      581        96.83  95.11  97.96       1          0.94        18        0                     4       0
+E_M_final24_crop          0         meta1  600      598        99.67  98.79  99.91       0          0.64         2        2                     1       0
+E_M_final24_crop          0         meta2  600      594        99.00  97.84  99.54       2          1.21         4        6                     4       0
+E_M_final24_crop          1        single 1900     1900       100.00  99.80 100.00       0          0.20         0        0                     0       0
+E_M_final24_crop          1        burst4  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_crop          1        burst8  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_crop          1       burst10  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_crop          1 burst10_paper 1900     1900       100.00  99.80 100.00       0          0.20         0        0                     0       0
+E_M_final24_crop          1            k2  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_crop          1            k3  600      596        99.33  98.30  99.74       0          0.64         4        0                     0       0
+E_M_final24_crop          1            k5  600      591        98.50  97.17  99.21       0          0.64         9        0                     0       0
+E_M_final24_crop          1    mburst2_L8  600      595        99.17  98.06  99.64       0          0.64         5        0                     0       0
+E_M_final24_crop          1    mburst3_L8  600      580        96.67  94.91  97.83       0          0.64        20        0                     0       0
+E_M_final24_crop          1  single+meta1  600      599        99.83  99.06  99.97       1          0.94         0        0                     0       0
+E_M_final24_crop          1  single+meta2  600      599        99.83  99.06  99.97       0          0.64         1        0                     0       0
+E_M_final24_crop          1         meta1  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_crop          1         meta2  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_full          1        single  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_full          1        burst4  600      600       100.00  99.36 100.00       0          0.64         0        0                     0       0
+E_M_final24_full          1        burst8  300      300       100.00  98.74 100.00       0          1.26         0        0                     0       0
+E_M_final24_full          1       burst10  600      596        99.33  98.30  99.74       2          1.21         2        0                     0       1
+E_M_final24_full          1 burst10_paper  300      298        99.33  97.60  99.82       0          1.26         2        0                     0       1
+
+=== E_N_crop: second pass used (protected): 21; outcomes: {'exact': 21} | by scenario: {'k5': 11, 'mburst3_L8': 6, 'k3': 2, 'mburst2_L8': 1, 'k2': 1}
+backtracking used (protected): 2 {'exact': 2}
+
+=== E_N_full: second pass used (protected): 10; outcomes: {'exact': 10} | by scenario: {'k5': 5, 'mburst2_L8': 2, 'mburst3_L8': 1, 'k3': 1, 'k2': 1}
+backtracking used (protected): 12 {'exact': 12}
+
+=== every failure with protected records
+      run          dataset      scenario  trial      outcome receiver_status first_status  second_pass  n_corrections  n_joint_events  backtracked  hypotheses_tested  rec_psnr_db  base_psnr_db
+E_N_crop     indian_pines    mburst3_L8     62  unrecovered     unrecovered  unrecovered            0              0               0            0            6885372        50.45         50.45
+E_N_crop     indian_pines    mburst3_L8     99  unrecovered     unrecovered  unrecovered            0              1               0            0            6542640        66.56          8.80
+E_N_crop              ksc    mburst3_L8     14  unrecovered     unrecovered  unrecovered            0              0               0            0            4913860        10.70         10.70
+E_N_crop          cuprite    mburst3_L8     14  unrecovered     unrecovered  unrecovered            0              1               0            0            6270768        69.31         50.96
+E_N_crop          cuprite    mburst3_L8     73  unrecovered     unrecovered  unrecovered            0              0               0            0            4012414        46.57         46.57
+E_N_crop          cuprite    mburst3_L8     48  unrecovered     unrecovered  unrecovered            0              0               0            0            7339668        43.69         43.69
+E_N_crop         botswana    mburst3_L8     67  unrecovered     unrecovered  unrecovered            0              0               0            0            9069540        54.46         54.46
+E_N_crop     indian_pines  single+meta1     96  unrecovered     unrecovered  unrecovered            0              0               0            0            5563998        50.82         50.82
+E_N_crop          salinas            k5      2  unrecovered     unrecovered  unrecovered            0              2               0            0            3224076        81.66          8.68
+E_N_full            pavia       burst10     10  unrecovered     unrecovered  unrecovered            0              1               0            0           33429242        43.98         42.58
+E_N_full          cuprite       burst10     45 miscorrected       recovered    recovered            0              1               0            0            1891840        80.32         83.40
+E_N_full     indian_pines    mburst3_L8     20  unrecovered     unrecovered  unrecovered            0              1               0            0            6848448         7.51          7.51
+E_N_full     indian_pines    mburst3_L8     24  unrecovered     unrecovered  unrecovered            0              0               0            0           10629056         5.35          5.35
+E_N_full       casi_t0180    mburst3_L8      4  unrecovered     unrecovered  unrecovered            0              1               0            0           17719628         9.85          9.85
+E_N_full          cuprite burst10_paper     49 miscorrected       recovered    recovered            0              1               0            0             457728        82.16         83.46
+E_N_full            pavia    mburst2_L8     21  unrecovered     unrecovered  unrecovered            0              0               0            0           26268942        10.15         10.15
+E_N_full yellowstone_sc00    mburst2_L8     16  unrecovered     unrecovered  unrecovered            0              1               0            0           31352039        10.02         10.02
+E_N_full       casi_t0180            k5     18  unrecovered     unrecovered  unrecovered            0              2               0            0           22533912         9.59          9.60
+E_N_full           hawaii            k5      8  unrecovered     unrecovered  unrecovered            0              0               0            0           41000276        66.25         66.25
+
+=== full width by scene
+          dataset            g  exact  unrecovered  miscorrected
+        botswana      several    125            0             0
+        botswana single event    250            0             0
+      casi_t0180      several    123            2             0
+      casi_t0180 single event    250            0             0
+         cuprite      several    125            0             0
+         cuprite single event    248            0             2
+          hawaii      several    124            1             0
+          hawaii single event    250            0             0
+hyperion_cuprite      several    125            0             0
+hyperion_cuprite single event    250            0             0
+    indian_pines      several    123            2             0
+    indian_pines single event    250            0             0
+             ksc      several    125            0             0
+             ksc single event    250            0             0
+           maine      several    125            0             0
+           maine single event    250            0             0
+           pavia      several    124            1             0
+           pavia single event    249            1             0
+         salinas      several    125            0             0
+         salinas single event    250            0             0
+yellowstone_sc00      several    124            1             0
+yellowstone_sc00 single event    250            0             0
+yellowstone_sc03      several    125            0             0
+yellowstone_sc03 single event    250            0             0
+overhead % full: median of scene medians 1.719 | crops: 6.532
+
+=== failures by the smallest row distance between two errors
+                      failed  silent  second_pass  trials
+run      kind   gap                                     
+E_N_crop bursts 0         2       0            0       2
+                1         5       0            0       5
+                2         0       0            7       7
+                >=3       0       0            0    1186
+         flips  0         0       0            0      19
+                1         1       0            0      36
+                2         0       0           14      22
+                >=3       0       0            0    1723
+E_N_full bursts 0         2       0            0       2
+                1         2       0            0       2
+                2         0       0            3       3
+                >=3       1       0            0     593
+         flips  0         2       0            0       6
+                1         0       0            0      15
+                2         0       0            7      14
+                >=3       0       0            0     865
+
+=== components (paired: same crops and errors; McNemar exact p)
+                     part                  variant    scenario    n  final_exact  variant_exact  final_only  variant_only  p_mcnemar  final_silent  variant_silent  final_detected  variant_detected  variant_budget  final_hyp_median  variant_hyp_median  final_hyp_mean  variant_hyp_mean
+                    crop                  no_diag     burst10  600          600            600           0             0     1.0000             0               0               0                 0               0          301824.0            344576.0     300040.5333       348449.5550
+                    crop                  no_diag          k5  600          599            599           0             0     1.0000             0               0               1                 1               0            2651.0              3456.5     159273.2333       159303.6233
+                    crop                  no_diag  mburst2_L8  600          600            600           0             0     1.0000             0               0               0                 0               0          146944.0            172288.0     152652.4250       178583.6067
+                    crop                  no_diag  mburst3_L8  600          593            593           0             0     1.0000             0               0               7                 7               0          212800.0            255488.0     355543.1883       392038.4417
+                    crop                  no_diag         all 2400         2392           2392           0             0     1.0000             0               0               8                 8               0          169024.0            206592.0     241877.3450       269593.8067
+                    full                  no_diag     burst10  300          299            299           0             0     1.0000             0               0               1                 1               0          974848.0           1182464.0    1367690.1533      1692587.6433
+                    crop             no_backtrack     burst10  600          600            600           0             0     1.0000             0               0               0                 0               0          301824.0            301824.0     300040.5333       300040.5333
+                    crop             no_backtrack          k5  600          599            599           0             0     1.0000             0               0               1                 1               0            2651.0              2651.0     159273.2333       149214.9933
+                    crop             no_backtrack  mburst2_L8  600          600            600           0             0     1.0000             0               0               0                 0               0          146944.0            146944.0     152652.4250       152652.4250
+                    crop             no_backtrack  mburst3_L8  600          593            591           2             0     0.5000             0               0               7                 9               0          212800.0            212800.0     355543.1883       360381.3733
+                    crop             no_backtrack         all 2400         2392           2390           2             0     0.5000             0               0               8                10               0          169024.0            169024.0     241877.3450       240572.3312
+                    full             no_backtrack     burst10  300          299            298           1             0     1.0000             0               0               1                 2               0          974848.0            974848.0    1367690.1533      1396654.0667
+                    crop              one_confirm     burst10  600          600            600           0             0     1.0000             0               0               0                 0               0          301824.0            301824.0     300040.5333       300040.5333
+                    crop              one_confirm          k5  600          599            600           0             1     1.0000             0               0               1                 0               0            2651.0              2619.0     159273.2333        54713.4917
+                    crop              one_confirm  mburst2_L8  600          600            600           0             0     1.0000             0               0               0                 0               0          146944.0            146944.0     152652.4250       147209.8100
+                    crop              one_confirm  mburst3_L8  600          593            593           0             0     1.0000             0               0               7                 7               0          212800.0            212224.0     355543.1883       263830.4100
+                    crop              one_confirm         all 2400         2392           2393           0             1     1.0000             0               0               8                 7               0          169024.0            167168.0     241877.3450       191448.5612
+                    full              one_confirm     burst10  300          299            299           0             0     1.0000             0               0               1                 1               0          974848.0            974848.0    1367690.1533      1310855.9600
+                    crop                 no_joint     burst10  600          600            600           0             0     1.0000             0               0               0                 0               0          301824.0            301824.0     300040.5333       300040.5333
+                    crop                 no_joint          k5  600          599            560          39             0     0.0000             0               2               1                38               0            2651.0              2651.0     159273.2333       143075.4517
+                    crop                 no_joint  mburst2_L8  600          600            600           0             0     1.0000             0               0               0                 0               0          146944.0            146944.0     152652.4250       148697.1700
+                    crop                 no_joint  mburst3_L8  600          593            592           1             0     1.0000             0               1               7                 7               0          212800.0            212800.0     355543.1883       252924.9000
+                    crop                 no_joint         all 2400         2392           2352          40             0     0.0000             0               3               8                45               0          169024.0            169216.0     241877.3450       211184.5138
+                    crop no_second_pass (derived)     burst10  600          600            600           0             0     1.0000             0               0               0                 0               0          301824.0                 NaN     300040.5333               NaN
+                    crop no_second_pass (derived)          k5  600          599            588          11             0     0.0010             0               0               1                12               0            2651.0                 NaN     159273.2333               NaN
+                    crop no_second_pass (derived)  mburst2_L8  600          600            599           1             0     1.0000             0               0               0                 1               0          146944.0                 NaN     152652.4250               NaN
+                    crop no_second_pass (derived)  mburst3_L8  600          593            587           6             0     0.0312             0               0               7                13               0          212800.0                 NaN     355543.1883               NaN
+                    crop no_second_pass (derived)         all 2400         2392           2374          18             0     0.0000             0               0               8                26               0          169024.0                 NaN     241877.3450               NaN
+                    full no_second_pass (derived)     burst10  300          299            299           0             0     1.0000             0               0               1                 1               0          974848.0                 NaN    1367690.1533               NaN
+full several (all 1,500) no_second_pass (derived)          k2  300          300            299           1             0     1.0000             0               0               0                 1               0            3796.0                 NaN     100913.3533               NaN
+full several (all 1,500) no_second_pass (derived)          k3  300          300            299           1             0     1.0000             0               0               0                 1               0            5233.0                 NaN      87130.5233               NaN
+full several (all 1,500) no_second_pass (derived)          k5  300          298            293           5             0     0.0625             0               0               2                 7               0           10683.0                 NaN     729289.2767               NaN
+full several (all 1,500) no_second_pass (derived)  mburst2_L8  300          298            296           2             0     0.5000             0               0               2                 4               0          507264.0                 NaN     954487.6767               NaN
+full several (all 1,500) no_second_pass (derived)  mburst3_L8  300          297            296           1             0     1.0000             0               0               3                 4               0          850624.0                 NaN    1185680.4633               NaN
+full several (all 1,500) no_second_pass (derived) all several 1500         1493           1483          10             0     0.0020             0               0               7                17               0           13777.0                 NaN     611500.2587               NaN

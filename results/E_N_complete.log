@@ -1,0 +1,6 @@
+attempt 1: 8 jobs, 3 workers
+crop: 11000 of 11000 trials, 13400 rows
+ablation_crop_no_diag: 2400 of 2400 trials, 2400 rows
+ablation_crop_no_backtrack: 2400 of 2400 trials, 2400 rows
+ablation_crop_one_confirm: 2400 of 2400 trials, 2400 rows
+crashed and repeated: 0 ; finished in 16s

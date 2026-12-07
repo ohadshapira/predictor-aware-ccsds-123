@@ -1,0 +1,3 @@
+dataset,scenario,trial,outcome_with_meta_errors,exact_with_clean_metadata
+salinas,single+meta1,95,miscorrected,1
+botswana,single+meta2,3,unrecovered,1
