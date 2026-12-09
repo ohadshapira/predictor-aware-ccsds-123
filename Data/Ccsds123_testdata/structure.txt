@@ -1,9 +1,0 @@
-Data/
-└── Ccsds123_testdata/
-    ├── hawaii/
-    ├── maine/
-    ├── yellowstone_sc00/
-    ├── yellowstone_sc03/
-    ├── yellowstone_sc10/
-    ├── yellowstone_sc11/
-    └── yellowstone_sc18/
