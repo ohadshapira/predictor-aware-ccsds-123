@@ -27,7 +27,9 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib import patheffects
 from matplotlib.lines import Line2D
+from matplotlib.patches import Patch, Rectangle
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
@@ -38,13 +40,18 @@ from edac_v2 import backtrack, codec as C, data, errors, metadata, stream  # noq
 OUT_FIG = REPO / 'CEAS' / 'latex' / 'figures'
 OUT_DATA = REPO / 'CEAS' / 'latex' / 'figures-src' / 'data'
 NZ, NY, NX = 6, 81, 81                           # crop of the figures: 6 bands of 81 x 81 samples
+# drawn at its printed size (0.82 of the 31 pc text width; the height keeps the earlier aspect ratio, so that the page
+# layout does not change), so that the font sizes below are the printed sizes
+FIG_W_CM = 0.82 * 31 * 12 / 72.27 * 2.54
+FIG_H_CM = FIG_W_CM * 13.4 / 11.6
+HALO = [patheffects.withStroke(linewidth=2.2, foreground='white')]   # keeps the markings visible on dark and light samples
 
 # colours: colour-blind-safe set (Okabe-Ito); every marking also differs in shape / line style
 COL = dict(ref='#E69F00', ok='#009E73', fail='#0072B2', diag='#CC79A7', suspect='#D55E00', true='#D55E00')
 
 plt.rcParams.update({
-    'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Helvetica', 'DejaVu Sans'], 'font.size': 7,
-    'axes.titlesize': 7, 'axes.labelsize': 7, 'xtick.labelsize': 6.5, 'ytick.labelsize': 6.5, 'axes.linewidth': 0.5,
+    'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Helvetica', 'DejaVu Sans'], 'font.size': 7.5,
+    'axes.titlesize': 7.5, 'axes.labelsize': 7.5, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'axes.linewidth': 0.5,
     'xtick.major.size': 2, 'ytick.major.size': 2, 'xtick.major.width': 0.5, 'ytick.major.width': 0.5,
     'pdf.fonttype': 42, 'ps.fonttype': 42, 'savefig.dpi': 600,
 })
@@ -125,11 +132,15 @@ def find_cases(trial, rng, max_tries=60000, rows=(35, 45), cols=(41, 59)):
 
 
 # ------------------------------------------------------------------------------------------------ drawing
+GRID = dict(left=0.10, right=0.865, bottom=0.15, top=0.965, wspace=0.42, hspace=0.48)   # layout at the printed size
+LEGEND_AT = (-0.22, -0.20)                                                                 # legend, in axes units of the left panel
+
+
 def axes_frame(ax, letter, title):
     ax.set_xlim(-0.5, NX - 0.5); ax.set_ylim(NY - 0.5, -0.5)
     ax.set_xticks(range(0, NX, 20)); ax.set_yticks(range(0, NY, 20))
     ax.set_xlabel('x (column)', labelpad=1.5); ax.set_ylabel('y (row)', labelpad=1.5)
-    ax.set_title(f'({letter}) {title}', loc='left', pad=3, fontweight='bold', fontsize=6.6)
+    ax.set_title(f'({letter}) {title}', loc='left', pad=3, fontweight='bold', fontsize=7.5)
 
 
 def draw_findings(ax, trial, res, z, true_row_col):
@@ -138,23 +149,25 @@ def draw_findings(ax, trial, res, z, true_row_col):
     g = info['g_fail']
     y_fail = g - z * NY
     refs = trial.stream.ref_cols[z * NY:(z + 1) * NY]
-    ax.scatter(refs, np.arange(NY), s=5, c=COL['ref'], edgecolors='white', linewidths=0.25, zorder=3)
-    handles = [Line2D([], [], marker='o', ls='', ms=3.2, mfc=COL['ref'], mec='white', mew=0.3, label='Reference samples')]
+    ax.scatter(refs, np.arange(NY), s=6, c=COL['ref'], edgecolors='white', linewidths=0.3, zorder=3)
+    handles = [Line2D([], [], marker='o', ls='', ms=3.6, mfc=COL['ref'], mec='white', mew=0.3, label='Reference samples')]
     if y_fail > 0:
-        ax.axhline(y_fail - 1, c=COL['ok'], lw=1.3, zorder=4)
-        handles.append(Line2D([], [], c=COL['ok'], lw=1.3, label=f'Last validated row ({y_fail - 1})'))
-    ax.axhline(y_fail, c=COL['fail'], lw=1.3, zorder=4)
-    handles.append(Line2D([], [], c=COL['fail'], lw=1.3, label=f'First failing row ({y_fail})'))
+        ax.plot([1.0, 1.0], [-0.5, y_fail - 0.5], c=COL['ok'], lw=3.0, solid_capstyle='butt', zorder=4, path_effects=HALO)
+        handles.append(Line2D([], [], c=COL['ok'], lw=3.0, solid_capstyle='butt', label=f'Validated rows (0\u2013{y_fail - 1})'))
+    ax.axhline(y_fail, c=COL['fail'], lw=1.2, zorder=4, path_effects=HALO)
+    handles.append(Line2D([], [], c=COL['fail'], lw=1.2, label=f'First failing row ({y_fail})'))
     if info['d_star'] is not None:
         d = info['d_star']
-        ax.plot([d, 0], [0, d], c=COL['diag'], lw=1.1, ls=(0, (5, 2)), zorder=4)
+        ax.plot([d, 0], [0, d], c=COL['diag'], lw=1.1, ls=(0, (5, 2)), zorder=4, path_effects=HALO)
         handles.append(Line2D([], [], c=COL['diag'], lw=1.1, ls=(0, (5, 2)), label=f'First failing diagonal ($d^*$ = {d})'))
     if info['applied']:
-        ax.plot([-0.5, info['c_max'] + 0.5], [y_fail, y_fail], c=COL['suspect'], lw=3.0, solid_capstyle='butt', zorder=5)
-        handles.append(Line2D([], [], c=COL['suspect'], lw=3.0, label=f'Suspect samples (columns 0-{info["c_max"]})'))
+        ax.add_patch(Rectangle((-0.5, y_fail - 2.0), info['c_max'] + 1.0, 4.0, fill=False, ec=COL['suspect'], lw=1.1, zorder=5,
+                               path_effects=HALO))
+        handles.append(Patch(fc='none', ec=COL['suspect'], lw=1.1, label=f'Suspect samples (columns 0\u2013{info["c_max"]})'))
     if true_row_col[0] is not None and z * NY <= true_row_col[0] < (z + 1) * NY:
-        ax.scatter([true_row_col[1]], [true_row_col[0] - z * NY], marker='x', s=22, c=COL['true'], linewidths=1.2, zorder=6)
-        handles.append(Line2D([], [], marker='x', ls='', ms=4.5, mec=COL['true'], mew=1.2, label='First wrong sample'))
+        ax.scatter([true_row_col[1]], [true_row_col[0] - z * NY], marker='x', s=30, c=COL['true'], linewidths=1.4, zorder=6,
+                   path_effects=HALO)
+        handles.append(Line2D([], [], marker='x', ls='', ms=5, mec=COL['true'], mew=1.4, label='First wrong sample'))
     return handles
 
 
@@ -178,16 +191,16 @@ def render(case, axes, letters, trial):
     handles = draw_findings(axes[0], trial, res, z, true_row_col)
     im = axes[1].imshow(err, cmap='gray', interpolation='nearest', aspect='equal', vmin=0, vmax=float(err.max()))
     row_bits = int(trial.stream.row_start[g + 1] - trial.stream.row_start[g])
-    axes[1].text(0.5, 0.93, f'{wrong_band:,} wrong samples in this band\n{wrong_total:,} in the 6 bands\n'
-                            f'flipped bit {bit - int(trial.stream.row_start[g])} of row {g} ({row_bits} bits)',
-                 transform=axes[1].transAxes, ha='center', va='top', fontsize=6.0,
+    axes[1].text(0.5, 0.96, f'{wrong_band:,} wrong samples\nin this band\n({wrong_total:,} in the 6 bands)\n'
+                            f'Flipped bit: {bit - int(trial.stream.row_start[g])} of\nrow {g} ({row_bits} bits)',
+                 transform=axes[1].transAxes, ha='center', va='top', fontsize=7.0,
                  bbox=dict(boxstyle='round,pad=0.3', fc='white', ec='0.35', lw=0.4, alpha=0.93), zorder=7)
     cax = axes[1].inset_axes([1.035, 0.0, 0.045, 1.0])
     cb = axes[1].figure.colorbar(im, cax=cax)
-    cb.ax.tick_params(labelsize=6, width=0.4, length=2); cb.outline.set_linewidth(0.4)
-    cb.set_label('Absolute error', fontsize=6.3, labelpad=2)
-    axes[0].legend(handles=handles, loc='upper center', bbox_to_anchor=(1.15, -0.19), ncol=3, fontsize=5.9, frameon=False,
-                   handlelength=1.8, columnspacing=1.0, handletextpad=0.5, labelspacing=0.3)
+    cb.ax.tick_params(labelsize=7, width=0.4, length=2); cb.outline.set_linewidth(0.4)
+    cb.set_label('Absolute error', fontsize=7.5, labelpad=2)
+    axes[0].legend(handles=handles, loc='upper left', bbox_to_anchor=LEGEND_AT, ncol=2, fontsize=7.5, frameon=False,
+                   handlelength=1.8, columnspacing=1.2, handletextpad=0.5, labelspacing=0.3)
     return {'band': z, 'row_of_cube': g, 'row_in_band': g - z * NY, 'row_bits': row_bits,
             'bit_in_row': bit - int(trial.stream.row_start[g]), 'aligned_after_failing_row': bool(info['aligned']),
             'first_failing_diagonal': info['d_star'], 'span_narrowed': bool(info['applied']), 'suspect_columns': info['S_cols'],
@@ -205,8 +218,9 @@ def main():
     trial = Trial(a.scene, a.crop_seed)
     cases = find_cases(trial, np.random.default_rng(a.search_seed))
     OUT_FIG.mkdir(parents=True, exist_ok=True); OUT_DATA.mkdir(parents=True, exist_ok=True)
-    fig = plt.figure(figsize=(11.6 / 2.54, 13.4 / 2.54))
-    gs = fig.add_gridspec(2, 2, left=0.085, right=0.885, bottom=0.115, top=0.965, wspace=0.30, hspace=0.42)
+    fig = plt.figure(figsize=(FIG_W_CM / 2.54, FIG_H_CM / 2.54))
+    gs = fig.add_gridspec(2, 2, left=GRID['left'], right=GRID['right'], bottom=GRID['bottom'], top=GRID['top'],
+                          wspace=GRID['wspace'], hspace=GRID['hspace'])
     info = {'scene': a.scene, 'crop_origin_zyx': [int(v) for v in trial.origin], 'crop_shape_zyx': [NZ, NY, NX],
             'desync': render(cases['desync'], [fig.add_subplot(gs[0, 0]), fig.add_subplot(gs[0, 1])], 'ab', trial),
             'sync': render(cases['sync'], [fig.add_subplot(gs[1, 0]), fig.add_subplot(gs[1, 1])], 'cd', trial)}

@@ -70,11 +70,11 @@ write their derived files again without a change.
 | In the paper | Run script and result folder | Analysis script and derived file |
 |---|---|---|
 | Tables 1-4 (crops) | `run_final2.py crop` -> `results/E_N_crop` | `analyze_final2.py` -> `results/analysis/E_N_outcomes.csv`, `E_N_gaps.csv`, `E_N_failures.csv`; `check_meta_failures_final.py` -> `meta_failures_check_E_N_crop.csv` |
-| Tables 2 and 5 (full width, twelve scenes) | `run_final2.py full` -> `results/E_N_full` | `analyze_final2.py` -> `E_N_outcomes.csv`, `E_N_scenes_full.csv` |
-| Table 5 (seven further scenes), Online Resource 1, Tables S6-S8 | `run_addendum.py run`, experiment A -> `results/E_N_supp_A_full` | `analyze_addendum.py all` -> `E_N_supp_A_scenes.csv`, `E_N_supp_A_types.csv`, `E_N_supp_A_desync.csv` |
+| Table 1 (full width, twelve scenes), Online Resource 1, Table S6 | `run_final2.py full` -> `results/E_N_full` | `analyze_final2.py` -> `E_N_outcomes.csv`, `E_N_scenes_full.csv` |
+| Section 3.6 (seven further scenes), Online Resource 1, Tables S7-S9 | `run_addendum.py run`, experiment A -> `results/E_N_supp_A_full` | `analyze_addendum.py all` -> `E_N_supp_A_scenes.csv`, `E_N_supp_A_types.csv`, `E_N_supp_A_desync.csv` |
 | Section 3.1 (flips that desynchronize the entropy decoder) | the two runs above | `posthoc_final2.py desync` -> `results/E_N_posthoc/desync.csv`; `analyze_addendum.py all` -> `E_N_supp_A_desync.csv` |
-| Table 6 (components) | `run_final2.py ablation` -> `results/E_N_ablation_*`; `run_addendum.py run`, experiment B -> `results/E_N_supp_B_full_one_confirm` | `analyze_final2.py` -> `E_N_ablation.csv`; `analyze_addendum.py all` -> `E_N_supp_B_paired.csv`, `E_N_supp_B_silent.csv`; `posthoc_final2.py nobacktrack` -> `results/E_N_posthoc/no_backtracking.csv` |
-| Section 3.9 and Online Resource 1, Table S11 (record comparison) | `run_final.py --record 16_16` -> `results/E_K_final_crop`, `E_K_final_full`; `run_final.py --record 24_8` -> `results/E_M_final24_crop`, `E_M_final24_full`; `run_checks.py` -> `results/E_L_check_32_0` | `compute_positions.py E_K_final_crop` -> `positions_E_K_final_crop.csv` |
+| Table 4 (components) | `run_final2.py ablation` -> `results/E_N_ablation_*`; `run_addendum.py run`, experiment B -> `results/E_N_supp_B_full_one_confirm` | `analyze_final2.py` -> `E_N_ablation.csv`; `analyze_addendum.py all` -> `E_N_supp_B_paired.csv`, `E_N_supp_B_silent.csv`; `posthoc_final2.py nobacktrack` -> `results/E_N_posthoc/no_backtracking.csv` |
+| Section 3.9 and Online Resource 1, Table S12 (record comparison) | `run_final.py --record 16_16` -> `results/E_K_final_crop`, `E_K_final_full`; `run_final.py --record 24_8` -> `results/E_M_final24_crop`, `E_M_final24_full`; `run_checks.py` -> `results/E_L_check_32_0` | `compute_positions.py E_K_final_crop` -> `positions_E_K_final_crop.csv` |
 | Section 3.9 (silent failures) | - | `diag_silent.py` -> `results/analysis/silent_failures.csv`; `posthoc_final2.py silent` -> `results/E_N_posthoc/silent_failures.csv` |
 | Section 3.6 and Online Resource 1, Table S5 (overhead per scene) | - | `overhead_full_width.py` -> `overhead_full_width.csv` |
 | Section 3.7 (cost of the codec configuration) | - | `analyze_static.py` -> `static_compression.csv` |
@@ -84,7 +84,7 @@ write their derived files again without a change.
 | Online Resource 1, Table S1 (erasures) | `run_erasure.py` -> `results/E_H_erasure` | - |
 | Online Resource 1, Section S5 (calibration) | - | `calibrate_step6.py` -> `step6_calibration.csv` |
 | Online Resource 1, Section S6 (joint search with plain records) | `python -m edac_v2.experiment` -> `results/E_C2_meta_step6`, `E_C3_meta_nostep6` | - |
-| Online Resource 1, Table S12 (design rule) | `run_fullwidth.py` -> `results/E_F_fullwidth` | `analyze_design_rule.py` -> `design_rule.csv`, `design_rule.md` |
+| Online Resource 1, Table S13 (design rule) | `run_fullwidth.py` -> `results/E_F_fullwidth` | `analyze_design_rule.py` -> `design_rule.csv`, `design_rule.md` |
 
 Derived files without a folder are in `results/analysis/`.
 
@@ -92,7 +92,7 @@ Derived files without a folder are in `results/analysis/`.
 
 `results/E_N_protocol.json` was written before the first trial of the final run (`run_final2.py freeze`). It holds the settings
 of the receiver, the codec parameters, the seeds, the numbers of trials, the rules for reporting and the SHA-256 values of the
-code files. `results/E_N_amendment.json` documents the one deviation (Section 2.7 of the paper). `results/E_N_addendum.json`
+code files. `results/E_N_amendment.json` documents the one deviation (Section 2.7 of the paper and Online Resource 1, Section S4). `results/E_N_addendum.json`
 was written before the first trial of the supplementary run (`run_addendum.py freeze`); it also holds the SHA-256 values of the
 code and of the result files that existed before it (`results/E_N_frozen_results.sha256`). That list also names eight files
 of development analyses (`results/analysis/baseline_rs*` and `fec_*`) which the paper does not use and which are not part of
