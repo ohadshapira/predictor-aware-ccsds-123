@@ -36,7 +36,7 @@ failure documents a known limit of the 16-bit row check of the earlier record. T
 ## Parameters of the paper
 
 The defaults of `codec.CodecParams` are **not** the parameters of the paper. The runs of the paper set them explicitly
-(`CEAS/tools/run_final.py`, lines 31-44, used by `run_final2.py` and `run_addendum.py`), and the protocol file
+(`CEAS/tools/run_final.py`, lines 31-44, used by `run_final2.py` and the `run_addendum*.py` scripts), and the protocol file
 `results/E_N_protocol.json` records them:
 
 | | Value |
@@ -58,15 +58,16 @@ same errors. All randomness derives from `--seed` (crop, stream errors, metadata
 the versions of the packages and the git commit.
 
 This command line uses the codec parameters of the paper, but the 16+16 record, one confirmation row and no backtracking: it
-is the runner of the development experiments. The final run and the supplementary run of the paper were made with
-`CEAS/tools/run_final2.py` and `CEAS/tools/run_addendum.py`, which call the same code with the record and the receiver of the
-table above.
+is the runner of the development experiments. The final run and the follow-up experiments A to D of the paper were made with
+`CEAS/tools/run_final2.py`, `run_addendum.py`, `run_addendum2.py` and `run_addendum3.py`, which call the same code with the
+record and the receiver of the table above.
 
 ## What the code covers
 
 * The bitstream of the codec is compared, bit for bit, with an independent literal encoder in the tests, and it was compared
-  with an independently developed high-level model of the standard on 16 crops (Section 2.7 of the paper). It was not checked
-  against official reference bitstreams.
+  with an independently developed high-level model of the standard (Section 2.7 of the paper). The log of the
+  comparison on one crop of each of the 19 scenes, with the codec parameters of the paper, is
+  `results/analysis/hlm_crossvalidation_upstream.log`. The codec was not checked against official reference bitstreams.
 * Only the image body is produced. The image header is not written: the records are computed, but they are not packed into
   the supplementary information tables of the header (Section 2.3 of the paper).
 * Not implemented: the hybrid and the block-adaptive entropy coders, the band-interleaved orders and near-lossless compression.

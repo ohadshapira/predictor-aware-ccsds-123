@@ -1,0 +1,1 @@
+dataset,scenario,trial,nz,ny,nx,crop_y0,n_stream_flips,outcome,receiver_status,first_status,second_pass,backtracked,n_corrections,n_joint_events,hypotheses_tested,recover_seconds,rec_frac_wrong,base_frac_wrong,rec_psnr_db,base_psnr_db,rec_ssim,base_ssim,rec_sam_deg,base_sam_deg,worse_than_without_recovery

@@ -1,0 +1,80 @@
+=== C: per part and length (exact = exact recoveries; silent / detected failures; intervals: Wilson 95 %)
+ part                       crops (101 columns)  crops (101 columns)  crops (101 columns)  crops (101 columns)    full width    full width    full width    full width         both         both         both         both
+scenario                               burst12              burst16              burst32          all lengths       burst12       burst16       burst32   all lengths      burst12      burst16      burst32  all lengths
+n                                          475                  475                  475                 1425           190           190           190           570          665          665          665         1995
+exact                                       15                    7                    0                   22             2             0             0             2           17            7            0           24
+exact_pct                                3.158                1.474                  0.0                1.544         1.053           0.0           0.0         0.351        2.556        1.053          0.0        1.203
+exact_ci_lo                              1.923                0.716                  0.0                1.022         0.289           0.0           0.0         0.096        1.602        0.511          0.0         0.81
+exact_ci_hi                              5.145                 3.01                0.802                2.327         3.756         1.982         1.982          1.27        4.056        2.157        0.574        1.784
+silent                                       1                    0                    1                    2             0             1             1             2            1            1            2            4
+silent_pct                               0.211                  0.0                0.211                 0.14           0.0         0.526         0.526         0.351         0.15         0.15        0.301        0.201
+silent_ci_lo                             0.037                  0.0                0.037                0.038           0.0         0.093         0.093         0.096        0.027        0.027        0.083        0.078
+silent_ci_hi                             1.183                0.802                1.183                 0.51         1.982         2.921         2.921          1.27        0.847        0.847         1.09        0.514
+detected                                   459                  468                  474                 1401           188           189           189           566          647          657          663         1967
+detected_pct                            96.632               98.526               99.789               98.316        98.947        99.474        99.474        99.298       97.293       98.797       99.699       98.596
+detected_ci_lo                          94.599                96.99               98.817               97.506        96.244        97.079        97.079         98.21       95.762       97.644        98.91       97.979
+detected_ci_hi                          97.916               99.284               99.963               98.866        99.711        99.907        99.907        99.727       98.281       99.389       99.917       99.027
+budget                                       0                    0                    0                    0             0             1             0             1            0            1            0            1
+reported_but_correct                         0                    0                    0                    0             0             0             0             0            0            0            0            0
+flipped_bits_mean                        7.061                9.063               17.017               11.047         7.084         9.011          17.0        11.032        7.068        9.048       17.012       11.043
+hyp_mean                           4908550.863          4981962.716          4608107.341           4832873.64  22353515.253  22210928.447  21280079.874  21948174.525  9892826.403  9904524.353  9371528.065  9722959.607
+time_median_s                           41.811               40.338               38.219               39.838       892.495       973.757       940.876       927.936       55.553       54.901        53.57       54.552
+time_max_s                             205.764              249.852              216.073              249.852      4429.673      4498.994      5431.188      5431.188     4429.673     4498.994     5431.188     5431.188
+exact_with_joint_search                     15                    7                    0                   22             2             0             0             2           17            7            0           24
+exact_with_second_pass                       0                    0                    0                    0             0             0             0             0            0            0            0            0
+exact_with_backtracking                      0                    0                    0                    0             0             0             0             0            0            0            0            0
+exact_with_one_correction                   15                    7                    0                   22             2             0             0             2           17            7            0           24
+
+=== C: per scene and part, all lengths
+                part             dataset  width  n  exact  silent  detected
+crops (101 columns)            botswana    101 75      0       0        75
+crops (101 columns)          casi_t0180    101 75      1       0        74
+crops (101 columns)          casi_t0477    101 75      2       0        73
+crops (101 columns)             cuprite    101 75      2       0        73
+crops (101 columns)              hawaii    101 75      1       0        74
+crops (101 columns)    hyperion_cuprite    101 75      1       0        74
+crops (101 columns)    hyperion_ertaale    101 75      1       0        74
+crops (101 columns) hyperion_lakemonona    101 75      1       0        74
+crops (101 columns) hyperion_mtsthelens    101 75      2       0        73
+crops (101 columns)        indian_pines    101 75      0       0        75
+crops (101 columns)                 ksc    101 75      2       0        73
+crops (101 columns)               maine    101 75      1       0        74
+crops (101 columns)               pavia    101 75      1       0        74
+crops (101 columns)             salinas    101 75      0       0        75
+crops (101 columns)    yellowstone_sc00    101 75      0       0        75
+crops (101 columns)    yellowstone_sc03    101 75      0       2        73
+crops (101 columns)    yellowstone_sc10    101 75      3       0        72
+crops (101 columns)    yellowstone_sc11    101 75      3       0        72
+crops (101 columns)    yellowstone_sc18    101 75      1       0        74
+         full width        indian_pines    145 30      0       0        30
+         full width             salinas    217 30      0       0        30
+         full width            botswana    256 30      0       1        29
+         full width    hyperion_cuprite    256 30      0       0        30
+         full width    hyperion_ertaale    256 30      1       0        29
+         full width hyperion_lakemonona    256 30      0       0        30
+         full width hyperion_mtsthelens    256 30      0       0        30
+         full width          casi_t0180    405 30      0       0        30
+         full width          casi_t0477    406 30      1       1        28
+         full width             cuprite    614 30      0       0        30
+         full width              hawaii    614 30      0       0        30
+         full width                 ksc    614 30      0       0        30
+         full width    yellowstone_sc00    677 30      0       0        30
+         full width    yellowstone_sc10    677 30      0       0        30
+         full width    yellowstone_sc11    677 30      0       0        30
+         full width    yellowstone_sc18    677 30      0       0        30
+         full width               maine    680 30      0       0        30
+         full width    yellowstone_sc03    680 30      0       0        30
+         full width               pavia    715 30      0       0        30
+
+=== C: silent failures per scene, part and length
+                part          dataset  width scenario  n  silent
+crops (101 columns) yellowstone_sc03    101  burst12 25       1
+crops (101 columns) yellowstone_sc03    101  burst32 25       1
+         full width         botswana    256  burst32 10       1
+         full width       casi_t0477    406  burst16 10       1
+
+=== C: trials that are not restored exactly: 1971 of 1995
+crops (101 columns), silent: 2 trials; share of wrong samples with the recovery: median 0.03 %, without: median 0.03 %; PSNR with the recovery: median 84.8 dB, without: median 84.8 dB; more wrong samples with the recovery than without in 0 trials, fewer in 0, the same in 2
+crops (101 columns), detected: 1401 trials; share of wrong samples with the recovery: median 33.64 %, without: median 33.64 %; PSNR with the recovery: median 36.5 dB, without: median 36.5 dB; more wrong samples with the recovery than without in 8 trials, fewer in 1, the same in 1392
+full width, silent: 2 trials; share of wrong samples with the recovery: median 0.79 %, without: median 0.21 %; PSNR with the recovery: median 74.9 dB, without: median 77.7 dB; more wrong samples with the recovery than without in 2 trials, fewer in 0, the same in 0
+full width, detected: 566 trials; share of wrong samples with the recovery: median 30.17 %, without: median 29.70 %; PSNR with the recovery: median 22.0 dB, without: median 22.0 dB; more wrong samples with the recovery than without in 19 trials, fewer in 0, the same in 547

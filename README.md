@@ -56,7 +56,7 @@ Data/Ccsds123_testdata/CASI/*.raw                t0180, t0477
 Data/Ccsds123_testdata/Hyperion/*.raw            Cuprite, ErtaAle, LakeMonona, MtStHelens
 ```
 
-The file names are listed in `edac_v2/data.py` and in Online Resource 1 of the paper (Table S3).
+Table S2 of Online Resource 1 lists the scenes, and `edac_v2/data.py` names their files.
 
 ## From the result files to the tables of the paper
 
@@ -69,37 +69,61 @@ write their derived files again without a change.
 
 | In the paper | Run script and result folder | Analysis script and derived file |
 |---|---|---|
-| Tables 1-4 (crops) | `run_final2.py crop` -> `results/E_N_crop` | `analyze_final2.py` -> `results/analysis/E_N_outcomes.csv`, `E_N_gaps.csv`, `E_N_failures.csv`; `check_meta_failures_final.py` -> `meta_failures_check_E_N_crop.csv` |
-| Table 1 (full width, twelve scenes), Online Resource 1, Table S6 | `run_final2.py full` -> `results/E_N_full` | `analyze_final2.py` -> `E_N_outcomes.csv`, `E_N_scenes_full.csv` |
-| Section 3.6 (seven further scenes), Online Resource 1, Tables S7-S9 | `run_addendum.py run`, experiment A -> `results/E_N_supp_A_full` | `analyze_addendum.py all` -> `E_N_supp_A_scenes.csv`, `E_N_supp_A_types.csv`, `E_N_supp_A_desync.csv` |
-| Section 3.1 (flips that desynchronize the entropy decoder) | the two runs above | `posthoc_final2.py desync` -> `results/E_N_posthoc/desync.csv`; `analyze_addendum.py all` -> `E_N_supp_A_desync.csv` |
+| Tables 1-3 (crops) | `run_final2.py crop` -> `results/E_N_crop` | `analyze_final2.py` -> `results/analysis/E_N_outcomes.csv`, `E_N_gaps.csv`, `E_N_failures.csv`; `check_meta_failures_final.py` -> `meta_failures_check_E_N_crop.csv` |
+| Table 1 (full width, twelve scenes) and Online Resource 1, Table S5 (per scene) | `run_final2.py full` -> `results/E_N_full` | `analyze_final2.py` -> `E_N_outcomes.csv`, `E_N_scenes_full.csv` |
+| Section 3.6 (seven further scenes) and Online Resource 1, Table S5 | `run_addendum.py run`, experiment A -> `results/E_N_supp_A_full` | `analyze_addendum.py all` -> `E_N_supp_A_scenes.csv`, `E_N_supp_A_types.csv`, `E_N_supp_A_desync.csv` |
+| Section 3.6 and Online Resource 1, Section S5 (complete scenes) | `run_addendum3.py run`, experiment D -> `results/E_N_supp_D` | `analyze_addendum3.py` -> `E_N_supp_D_summary.csv`, `E_N_supp_D_scenes.csv`, `E_N_supp_D_failures.csv` |
+| Section 3.9 and Online Resource 1, Table S6 (bursts longer than the search) | `run_addendum2.py run`, experiment C -> `results/E_N_supp_C_crop`, `E_N_supp_C_full` | `analyze_addendum2.py` -> `E_N_supp_C_summary.csv`, `E_N_supp_C_scenes.csv`, `E_N_supp_C_failures.csv` |
+| Section 3.1 (flips that desynchronize the entropy decoder) | `results/E_N_crop`, `E_N_full`, `E_N_supp_A_full` | `posthoc_final2.py desync` -> `results/E_N_posthoc/desync.csv`; `analyze_addendum.py all` -> `E_N_supp_A_desync.csv` |
 | Table 4 (components) | `run_final2.py ablation` -> `results/E_N_ablation_*`; `run_addendum.py run`, experiment B -> `results/E_N_supp_B_full_one_confirm` | `analyze_final2.py` -> `E_N_ablation.csv`; `analyze_addendum.py all` -> `E_N_supp_B_paired.csv`, `E_N_supp_B_silent.csv`; `posthoc_final2.py nobacktrack` -> `results/E_N_posthoc/no_backtracking.csv` |
-| Section 3.9 and Online Resource 1, Table S12 (record comparison) | `run_final.py --record 16_16` -> `results/E_K_final_crop`, `E_K_final_full`; `run_final.py --record 24_8` -> `results/E_M_final24_crop`, `E_M_final24_full`; `run_checks.py` -> `results/E_L_check_32_0` | `compute_positions.py E_K_final_crop` -> `positions_E_K_final_crop.csv` |
+| Section 3.9 and Online Resource 1, Table S7 (record comparison) | `run_final.py --record 16_16` -> `results/E_K_final_crop`, `E_K_final_full`; `run_final.py --record 24_8` -> `results/E_M_final24_crop`, `E_M_final24_full`; `run_checks.py` -> `results/E_L_check_32_0` | `compute_positions.py E_K_final_crop` -> `positions_E_K_final_crop.csv` |
 | Section 3.9 (silent failures) | - | `diag_silent.py` -> `results/analysis/silent_failures.csv`; `posthoc_final2.py silent` -> `results/E_N_posthoc/silent_failures.csv` |
-| Section 3.6 and Online Resource 1, Table S5 (overhead per scene) | - | `overhead_full_width.py` -> `overhead_full_width.csv` |
+| Section 3.6 and Online Resource 1, Table S2 (overhead per scene) | - | `overhead_full_width.py` -> `overhead_full_width.csv` |
+| Section 3.7 (later run with other crop sizes and anchor steps) | `exp_diag_scaling.py long --trials 150` -> `results/E_X_diagscale_long` | `analyze_diag_scaling.py long` -> `results/E_X_diagscale_long/summary.csv` |
 | Section 3.7 (cost of the codec configuration) | - | `analyze_static.py` -> `static_compression.csv` |
-| Section 3.7 and Online Resource 1, Section S9 (earlier receiver) | `python -m edac_v2.experiment` -> `results/E_D0_rowonly`, `E_D1_diag`, `E_A_s6`, `E_A2_s6`, `E_Bstream_s6`; `run_backtrack.py` -> `results/E_G_backtrack`; `run_variants.py` -> `results/E_I_confirm2` | - |
-| Section 2.6 (share of flips that leave the next row wrong) | - | `analyze_propagation.py --per-scene 200` -> `propagation.csv`, `propagation_summary.md` |
-| Section 2.6 (bit-level example), Section 3.8 and Fig. 3 | `make_example_bitlevel.py`, `make_fig45.py` (both need the Indian Pines scene) | - |
-| Online Resource 1, Table S1 (erasures) | `run_erasure.py` -> `results/E_H_erasure` | - |
-| Online Resource 1, Section S5 (calibration) | - | `calibrate_step6.py` -> `step6_calibration.csv` |
-| Online Resource 1, Section S6 (joint search with plain records) | `python -m edac_v2.experiment` -> `results/E_C2_meta_step6`, `E_C3_meta_nostep6` | - |
-| Online Resource 1, Table S13 (design rule) | `run_fullwidth.py` -> `results/E_F_fullwidth` | `analyze_design_rule.py` -> `design_rule.csv`, `design_rule.md` |
+| Section 3.9 and Online Resource 1, Section S6 (development experiments with the 16+16 record) | `python -m edac_v2.experiment` -> `results/E_D0_rowonly`, `E_D1_diag`, `E_A_s6`, `E_A2_s6`, `E_Bstream_s6`; `run_backtrack.py` -> `results/E_G_backtrack`; `run_variants.py` -> `results/E_I_confirm2` | - |
+| Figs. 4 and 5 | `make_fig45.py` (needs the Indian Pines scene) | - |
+| Online Resource 1, Section S1 (calibration) | - | `calibrate_step6.py` -> `step6_calibration.csv` |
+| Online Resource 1, Section S3 (joint search with plain records) | `python -m edac_v2.experiment` -> `results/E_C2_meta_step6`, `E_C3_meta_nostep6` | - |
 
-Derived files without a folder are in `results/analysis/`.
+Derived files without a folder are in `results/analysis/`. The folders, derived files and scripts that the table does not name belong to
+earlier development runs (for example `E_F_fullwidth`, `E_H_erasure` and `E_N_dev_*`). The paper gives no results from them.
 
-## Protocol of the final run
+Two items are in the repository in addition to the results of the paper:
+
+* `results/E_X_diagscale_long_burst`: the later run of Section 3.7 with one burst of ten bits instead of one flipped bit
+  (`exp_diag_scaling.py long_burst --trials 25`; 900 streams, four anchor steps, each with and without the diagonal pass). 899 of
+  the streams were restored exactly in all variants. One (Yellowstone sc00, crop of 101 x 307) was restored at three of the four
+  steps and ended as a silent failure at the step of 5 columns, with and without the diagonal pass.
+* `results/analysis/hlm_crossvalidation_upstream.log`: a comparison of the codec with the high-level model of the standard that
+  Section 2.7 cites, on one crop of 6 x 101 x 101 samples of each of the 19 scenes, with the codec parameters of the paper. The
+  bitstreams are identical, apart from zero padding at the end of the model's output.
+
+## Protocols
 
 `results/E_N_protocol.json` was written before the first trial of the final run (`run_final2.py freeze`). It holds the settings
 of the receiver, the codec parameters, the seeds, the numbers of trials, the rules for reporting and the SHA-256 values of the
-code files. `results/E_N_amendment.json` documents the one deviation (Section 2.7 of the paper and Online Resource 1, Section S4). `results/E_N_addendum.json`
-was written before the first trial of the supplementary run (`run_addendum.py freeze`); it also holds the SHA-256 values of the
-code and of the result files that existed before it (`results/E_N_frozen_results.sha256`). That list also names eight files
-of development analyses (`results/analysis/baseline_rs*` and `fec_*`) which the paper does not use and which are not part of
-this repository. `python CEAS/tools/run_addendum.py check` compares the code and the result files with the protocol; in a copy
-of this repository it reports these eight files and no other. The run scripts refuse to start if
-the code or the lists of trials differ from the protocol. They write to `results/`; the result files of this repository are
-the ones the paper reports and should not be overwritten.
+code files. `results/E_N_amendment.json` documents the one deviation (Online Resource 1, Section S2).
+
+The three follow-up protocols of the paper were written after the results of all earlier runs were known, each before the first
+trial of its own experiments:
+
+| Follow-up protocol | Experiments | File | Run script |
+|---|---|---|---|
+| First | A (seven further scenes), B (one confirmation row, no second pass) | `results/E_N_addendum.json` | `run_addendum.py` |
+| Second | C (bursts of 12, 16 and 32 bits) | `results/E_N_addendum2.json` | `run_addendum2.py` |
+| Third | D (complete scenes) | `results/E_N_addendum3.json` | `run_addendum3.py` |
+
+Each of them also holds the SHA-256 values of the code and, in a list of its own (`results/E_N_frozen_results.sha256`,
+`E_N_frozen_results2.sha256`, `E_N_frozen_results3.sha256`), of the result files that existed before it. The lists also name
+eight files of development analyses (`results/analysis/baseline_rs*` and `fec_*`) which the paper does not use and which are
+not part of this repository. The step `check` of the three run scripts (for example `python CEAS/tools/run_addendum3.py check`) compares the code
+and the result files with the protocol. In a copy of this repository it stops and reports the eight files and no other.
+
+The later run of Section 3.7 (`exp_diag_scaling.py long`) and the analyses marked "post hoc" are not part of a protocol.
+
+The run scripts of the protocols refuse to start if the code or the lists of trials differ from the protocol. They write to
+`results/`; the result files of this repository are the ones the paper reports and should not be overwritten.
 
 ## Acknowledgment
 

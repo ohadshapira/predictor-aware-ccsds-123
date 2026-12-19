@@ -1,0 +1,40 @@
+upstream model: NTNU-SmallSat-Lab/ccsds123_issue_2_verification_model at commit b78dc8e (package ccsds123_i2_hlm), 2026-12-02T12:34:38+02:00
+crop-u16be-6x101x101.raw
+indian_pines           origin=(203, 28, 30) shape=(6, 101, 101) P=3: body 310031 b (model 310056 b, zero padding 25 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+salinas                origin=(206, 257, 80) shape=(6, 101, 101) P=3: body 281536 b (model 281576 b, zero padding 40 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+ksc                    origin=(161, 257, 351) shape=(6, 101, 101) P=3: body 267218 b (model 267240 b, zero padding 22 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+pavia                  origin=(91, 622, 420) shape=(6, 101, 101) P=3: body 466674 b (model 466728 b, zero padding 54 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+cuprite                origin=(206, 257, 351) shape=(6, 101, 101) P=3: body 477713 b (model 477736 b, zero padding 23 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+botswana               origin=(132, 860, 106) shape=(6, 101, 101) P=3: body 311443 b (model 311464 b, zero padding 21 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+yellowstone_sc00       origin=(206, 257, 394) shape=(6, 101, 101) P=3: body 261042 b (model 261096 b, zero padding 54 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+yellowstone_sc03       origin=(206, 257, 396) shape=(6, 101, 101) P=3: body 384867 b (model 384872 b, zero padding 5 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+yellowstone_sc10       origin=(206, 257, 394) shape=(6, 101, 101) P=3: body 222595 b (model 222632 b, zero padding 37 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+yellowstone_sc11       origin=(206, 257, 394) shape=(6, 101, 101) P=3: body 219326 b (model 219368 b, zero padding 42 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+yellowstone_sc18       origin=(206, 257, 394) shape=(6, 101, 101) P=3: body 237204 b (model 237224 b, zero padding 20 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+hawaii                 origin=(206, 257, 351) shape=(6, 101, 101) P=3: body 202518 b (model 202536 b, zero padding 18 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+maine                  origin=(206, 257, 396) shape=(6, 101, 101) P=3: body 181675 b (model 181736 b, zero padding 61 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+casi_t0180             origin=(63, 1720, 208) shape=(6, 101, 101) P=3: body 309972 b (model 309992 b, zero padding 20 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+casi_t0477             origin=(63, 703, 209) shape=(6, 101, 101) P=3: body 308447 b (model 308456 b, zero padding 9 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+hyperion_cuprite       origin=(223, 577, 106) shape=(6, 101, 101) P=3: body 374755 b (model 374760 b, zero padding 5 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+hyperion_ertaale       origin=(223, 1929, 106) shape=(6, 101, 101) P=3: body 381860 b (model 381864 b, zero padding 4 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+hyperion_lakemonona    origin=(223, 1922, 106) shape=(6, 101, 101) P=3: body 387144 b (model 387176 b, zero padding 32 b) -> IDENTICAL
+crop-u16be-6x101x101.raw
+hyperion_mtsthelens    origin=(223, 1964, 106) shape=(6, 101, 101) P=3: body 382398 b (model 382440 b, zero padding 42 b) -> IDENTICAL
+exit 0

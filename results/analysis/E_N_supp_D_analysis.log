@@ -1,0 +1,52 @@
+=== D: per type of error (exact = exact recoveries; silent / detected failures; intervals: Wilson 95 %)
+ scenario                     single      burst10  burst10_paper        k3  mburst2_L8   all types
+n                               160          160            160       160         160         800
+exact                           160          160            160       160         160         800
+exact_pct                     100.0        100.0          100.0     100.0       100.0       100.0
+exact_ci_lo                  97.655       97.655         97.655    97.655      97.655      99.522
+exact_ci_hi                   100.0        100.0          100.0     100.0       100.0       100.0
+silent                            0            0              0         0           0           0
+silent_pct                      0.0          0.0            0.0       0.0         0.0         0.0
+silent_ci_lo                    0.0          0.0            0.0       0.0         0.0         0.0
+silent_ci_hi                  2.345        2.345          2.345     2.345       2.345       0.478
+detected                          0            0              0         0           0           0
+detected_pct                    0.0          0.0            0.0       0.0         0.0         0.0
+detected_ci_lo                  0.0          0.0            0.0       0.0         0.0         0.0
+detected_ci_hi                2.345        2.345          2.345     2.345       2.345       0.478
+budget                            0            0              0         0           0           0
+reported_but_correct              0            0              0         0           0           0
+flipped_bits_mean               1.0        6.188           5.55       3.0       9.912        5.13
+hyp_mean                   1925.562  1258603.356       798047.2  5901.319    597823.2  532460.127
+time_median_s                 8.315       27.533         21.464    15.568       24.01      15.695
+time_max_s                   10.275      644.784        153.462    26.126       72.08     644.784
+exact_with_joint_search           0            0              0         0           0           0
+exact_with_second_pass            0            0              0         0           0           0
+exact_with_backtracking           0            1              0         0           0           1
+exact_with_one_correction       160          160            160         0           0         480
+
+=== D: per scene, all types
+          dataset  bands  lines  width  samples   rows  stream_mbit_mean  bits_per_sample_mean  records_pct_mean  n  exact  silent  detected   hyp_mean  time_median_s  time_max_s
+    indian_pines    220    145    145  4625500  31900            31.299                 6.767             4.077 50     50       0         0  216964.86          1.451       7.080
+         salinas    224    512    217 24887296 114688           127.533                 5.124             3.597 50     50       0         0  225062.78          5.427      10.285
+             ksc    176    512    614 55328768  90112           245.115                 4.430             1.471 50     50       0         0  766448.90         17.005     127.737
+           pavia    102   1096    715 79931280 111792           558.818                 6.991             0.800 50     50       0         0 1194389.76         34.926     644.784
+         cuprite    224    512    614 70418432 114688           451.980                 6.418             1.015 50     50       0         0  614443.32         18.647     168.125
+        botswana    145   1476    256 54789120 214020           372.044                 6.790             2.301 50     50       0         0  337125.76         12.401      22.002
+yellowstone_sc00    224    512    677 77643776 114688           380.085                 4.895             1.207 50     50       0         0  696002.30         24.024      96.688
+yellowstone_sc03    224    512    680 77987840 114688           552.949                 7.090             0.830 50     50       0         0  637425.32         25.013     111.223
+yellowstone_sc10    224    512    677 77643776 114688           308.928                 3.979             1.485 50     50       0         0  627005.38         23.909      73.588
+yellowstone_sc11    224    512    677 77643776 114688           339.169                 4.368             1.353 50     50       0         0  499715.14         22.419      54.097
+yellowstone_sc18    224    512    677 77643776 114688           376.666                 4.851             1.218 50     50       0         0  738436.50         24.544     153.462
+          hawaii    224    512    614 70418432 114688           224.151                 3.183             2.047 50     50       0         0  385133.48         16.686      41.415
+           maine    224    512    680 77987840 114688           259.962                 3.333             1.765 50     50       0         0  479344.52         23.121      63.935
+      casi_t0180     72   2852    405 83164320 205344           435.200                 5.233             1.887 50     50       0         0  431672.30         17.693      37.580
+      casi_t0477     72   1225    406 35809200  88200           202.599                 5.658             1.741 50     50       0         0  441693.08          8.749      26.985
+hyperion_cuprite    242   1024    256 63438848 247808           356.937                 5.626             2.777 50     50       0         0  228498.64         12.328      16.737
+
+=== D: silent failures per scene and type
+ none
+
+=== D: detected failures per scene and type
+ none
+
+=== D: trials that are not restored exactly: 0 of 800
